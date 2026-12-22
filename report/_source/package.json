@@ -1,0 +1,12 @@
+{
+  "name": "recipe-genie-report",
+  "private": true,
+  "description": "Builds the CN7021 group report (Word) from content modules, figures and measured data",
+  "scripts": {
+    "build": "node build_report.js && zip -d ../Recipe_Genie_CN7021_Group_Report.docx '*/' >/dev/null 2>&1 || true",
+    "figures": "bash tools/make_figures.sh"
+  },
+  "dependencies": {
+    "docx": "9.19.0"
+  }
+}

@@ -1,0 +1,10 @@
+SMOKE: models: gemini-4-hydrogen / gemini-3.5-flash-lite / gemini-4-hydrogen
+SMOKE: auth OK
+SMOKE: firestore rules + diet OK
+SMOKE: mood OK in 2546 ms: Creamy Coconut & Chickpea Curry (15 min), Pesto & Butter Bean Smash (10 min), Spicy Tomato & Lentil Soup (20 min)
+SMOKE: recipe OK in 6988 ms: "Creamy Coconut & Chickpea Curry", 7 ingredients, 6 steps, 420 kcal
+SMOKE: allergy warnings: 
+SMOKE: recipe saved to history OK
+SMOKE: maps OK in 19825 ms: 6 places, 6 sources; first: Morrisons
+SMOKE: cleanup OK
+00:36 +1: All tests passed!

@@ -1,0 +1,511 @@
+{
+ "ksloc": 9.842,
+ "basic": {
+  "organic": {
+   "a": 2.4,
+   "b": 1.05,
+   "c": 2.5,
+   "d": 0.38,
+   "effort": 26.48187738868504,
+   "tdev": 8.682814871949372,
+   "staff": 3.0499184629902873
+  },
+  "semi-detached": {
+   "a": 3.0,
+   "b": 1.12,
+   "c": 2.5,
+   "d": 0.35,
+   "effort": 38.848532561874215,
+   "tdev": 8.999556859997618,
+   "staff": 4.316716163498355
+  },
+  "embedded": {
+   "a": 3.6,
+   "b": 1.2,
+   "c": 2.5,
+   "d": 0.32,
+   "effort": 55.97608670414902,
+   "tdev": 9.063601850743478,
+   "staff": 6.17592074607264
+  }
+ },
+ "intermediate": {
+  "a": 3.0,
+  "b": 1.12,
+  "nominal": 38.848532561874215,
+  "eaf": 1.382669223353718,
+  "effort": 53.71467034575824,
+  "tdev": 10.080278448538053,
+  "staff": 5.328689144846837,
+  "drivers": [
+   {
+    "driver": "RELY",
+    "rating": "High",
+    "value": 1.15,
+    "reason": "a missed allergen could harm a user"
+   },
+   {
+    "driver": "DATA",
+    "rating": "Low",
+    "value": 0.94,
+    "reason": "small per-user documents"
+   },
+   {
+    "driver": "CPLX",
+    "rating": "High",
+    "value": 1.15,
+    "reason": "streams, concurrency, AI output parsing"
+   },
+   {
+    "driver": "TIME",
+    "rating": "Nominal",
+    "value": 1.0,
+    "reason": "no hard CPU limits"
+   },
+   {
+    "driver": "STOR",
+    "rating": "Nominal",
+    "value": 1.0,
+    "reason": "no storage limits"
+   },
+   {
+    "driver": "VIRT",
+    "rating": "High",
+    "value": 1.15,
+    "reason": "Flutter, Firebase and Gemini change often"
+   },
+   {
+    "driver": "TURN",
+    "rating": "Low",
+    "value": 0.87,
+    "reason": "interactive tools and hot reload"
+   },
+   {
+    "driver": "ACAP",
+    "rating": "Nominal",
+    "value": 1.0,
+    "reason": "average student analysts"
+   },
+   {
+    "driver": "AEXP",
+    "rating": "Low",
+    "value": 1.13,
+    "reason": "first AI cooking app for the team"
+   },
+   {
+    "driver": "PCAP",
+    "rating": "Nominal",
+    "value": 1.0,
+    "reason": "average programmers"
+   },
+   {
+    "driver": "VEXP",
+    "rating": "Low",
+    "value": 1.1,
+    "reason": "Firebase AI Logic is new to the team"
+   },
+   {
+    "driver": "LEXP",
+    "rating": "Nominal",
+    "value": 1.0,
+    "reason": "about a year of Dart"
+   },
+   {
+    "driver": "MODP",
+    "rating": "High",
+    "value": 0.91,
+    "reason": "layered design, lints, reviews"
+   },
+   {
+    "driver": "TOOL",
+    "rating": "High",
+    "value": 0.91,
+    "reason": "IDE, analyzer, CI, emulators"
+   },
+   {
+    "driver": "SCED",
+    "rating": "Low",
+    "value": 1.08,
+    "reason": "fixed coursework deadline"
+   }
+  ]
+ },
+ "cocomo2": {
+  "A": 2.94,
+  "B": 0.91,
+  "C": 3.67,
+  "D": 0.28,
+  "sum_sf": 19.66,
+  "E": 1.1066,
+  "size_e": 12.558739349103298,
+  "pm_nominal": 36.922693686363694,
+  "eaf": 1.5239418270219,
+  "effort": 56.268037274967064,
+  "pm_ns": 49.35792743418164,
+  "F": 0.31932000000000005,
+  "tdev": 10.834471215679757,
+  "staff": 5.193427178387385,
+  "scale_factors": [
+   {
+    "factor": "PREC",
+    "rating": "Low",
+    "value": 4.96,
+    "reason": "AI recipe extraction is new to the team"
+   },
+   {
+    "factor": "FLEX",
+    "rating": "High",
+    "value": 2.03,
+    "reason": "brief fixes goals, not methods"
+   },
+   {
+    "factor": "RESL",
+    "rating": "Nominal",
+    "value": 4.24,
+    "reason": "main risks spiked early (AI, Maps)"
+   },
+   {
+    "factor": "TEAM",
+    "rating": "High",
+    "value": 2.19,
+    "reason": "one cooperative four-person team"
+   },
+   {
+    "factor": "PMAT",
+    "rating": "Low",
+    "value": 6.24,
+    "reason": "CMM level 1 (upper half)"
+   }
+  ],
+  "multipliers": [
+   {
+    "driver": "RELY",
+    "rating": "High",
+    "value": 1.1,
+    "reason": "a missed allergen could harm a user"
+   },
+   {
+    "driver": "DATA",
+    "rating": "Low",
+    "value": 0.9,
+    "reason": "small per-user documents"
+   },
+   {
+    "driver": "CPLX",
+    "rating": "High",
+    "value": 1.17,
+    "reason": "streams, concurrency, AI output parsing"
+   },
+   {
+    "driver": "RUSE",
+    "rating": "Nominal",
+    "value": 1.0,
+    "reason": "no reuse target"
+   },
+   {
+    "driver": "DOCU",
+    "rating": "Nominal",
+    "value": 1.0,
+    "reason": "documentation fits life-cycle needs"
+   },
+   {
+    "driver": "TIME",
+    "rating": "Nominal",
+    "value": 1.0,
+    "reason": ""
+   },
+   {
+    "driver": "STOR",
+    "rating": "Nominal",
+    "value": 1.0,
+    "reason": ""
+   },
+   {
+    "driver": "PVOL",
+    "rating": "High",
+    "value": 1.15,
+    "reason": "SDK and model changes during the project"
+   },
+   {
+    "driver": "ACAP",
+    "rating": "Nominal",
+    "value": 1.0,
+    "reason": ""
+   },
+   {
+    "driver": "PCAP",
+    "rating": "Nominal",
+    "value": 1.0,
+    "reason": ""
+   },
+   {
+    "driver": "PCON",
+    "rating": "Nominal",
+    "value": 1.0,
+    "reason": "stable team"
+   },
+   {
+    "driver": "APEX",
+    "rating": "Low",
+    "value": 1.1,
+    "reason": "about 6 months on this kind of app"
+   },
+   {
+    "driver": "PLEX",
+    "rating": "Low",
+    "value": 1.09,
+    "reason": "new to Firebase AI Logic"
+   },
+   {
+    "driver": "LTEX",
+    "rating": "Nominal",
+    "value": 1.0,
+    "reason": ""
+   },
+   {
+    "driver": "TOOL",
+    "rating": "High",
+    "value": 0.9,
+    "reason": "mature, integrated tools"
+   },
+   {
+    "driver": "SITE",
+    "rating": "High",
+    "value": 0.93,
+    "reason": "same city, online collaboration"
+   },
+   {
+    "driver": "SCED",
+    "rating": "Low",
+    "value": 1.14,
+    "reason": "85% of the nominal schedule"
+   }
+  ]
+ },
+ "fp": {
+  "types": {
+   "ILF": {
+    "weight": 7,
+    "complexity": "low",
+    "count": 5,
+    "points": 35,
+    "items": [
+     "user profile",
+     "diet profile and allergies",
+     "recipe library and history",
+     "meal log",
+     "cooking sessions"
+    ]
+   },
+   "EIF": {
+    "weight": 5,
+    "complexity": "low",
+    "count": 3,
+    "points": 15,
+    "items": [
+     "social video metadata",
+     "Google Maps place data",
+     "Remote Config parameters"
+    ]
+   },
+   "EI": {
+    "weight": 4,
+    "complexity": "average",
+    "count": 18,
+    "points": 72,
+    "items": [
+     "register",
+     "sign in",
+     "reset password",
+     "give or withdraw consent",
+     "maintain allergies",
+     "set diet type and calorie goal",
+     "set routine",
+     "submit video link",
+     "submit food photo",
+     "submit mood text",
+     "submit mood by voice",
+     "apply safe swap",
+     "voice command",
+     "ask Genie",
+     "finish cooking (save, rate)",
+     "log meal",
+     "delete health data",
+     "delete account"
+    ]
+   },
+   "EO": {
+    "weight": 5,
+    "complexity": "average",
+    "count": 9,
+    "points": 45,
+    "items": [
+     "recipe from video",
+     "recipe from photo",
+     "three mood ideas",
+     "allergy warnings with swaps",
+     "cooking step with timer alert",
+     "Ask Genie answer",
+     "nearby shops",
+     "nearby restaurants",
+     "daily calories against goal"
+    ]
+   },
+   "EQ": {
+    "weight": 4,
+    "complexity": "average",
+    "count": 5,
+    "points": 20,
+    "items": [
+     "library",
+     "history",
+     "profile and settings",
+     "meal log",
+     "directions link"
+    ]
+   }
+  },
+  "ufp": 187,
+  "gsc": [
+   {
+    "name": "Data communications",
+    "value": 4
+   },
+   {
+    "name": "Distributed data processing",
+    "value": 3
+   },
+   {
+    "name": "Performance",
+    "value": 4
+   },
+   {
+    "name": "Heavily used configuration",
+    "value": 2
+   },
+   {
+    "name": "Transaction rate",
+    "value": 3
+   },
+   {
+    "name": "Online data entry",
+    "value": 5
+   },
+   {
+    "name": "End-user efficiency",
+    "value": 5
+   },
+   {
+    "name": "Online update",
+    "value": 4
+   },
+   {
+    "name": "Complex processing",
+    "value": 4
+   },
+   {
+    "name": "Reusability",
+    "value": 2
+   },
+   {
+    "name": "Installation ease",
+    "value": 3
+   },
+   {
+    "name": "Operational ease",
+    "value": 3
+   },
+   {
+    "name": "Multiple sites",
+    "value": 3
+   },
+   {
+    "name": "Facilitate change",
+    "value": 2
+   }
+  ],
+  "tdi": 47,
+  "vaf": 1.12,
+  "afp": 209.44000000000003,
+  "sloc_per_fp": 46.99197860962566
+ },
+ "labour": {
+  "rates": {
+   "nlw": 12.71,
+   "market": 37.333333333333336
+  },
+  "hours_per_pm": 152,
+  "capacity_hours": 480,
+  "capacity_pm": 3.1578947368421053,
+  "rows": [
+   {
+    "name": "Planned team capacity (assumption)",
+    "pm": 3.1578947368421053,
+    "nlw": 6100.8,
+    "market": 17920.0
+   },
+   {
+    "name": "COCOMO 81 Basic, organic",
+    "pm": 26.48187738868504,
+    "nlw": 51160.8685647484,
+    "market": 150275.82688832472
+   },
+   {
+    "name": "COCOMO 81 Intermediate, semi-detached",
+    "pm": 53.71467034575824,
+    "nlw": 103772.44593437728,
+    "market": 304812.8493220628
+   },
+   {
+    "name": "COCOMO II Post-Architecture",
+    "pm": 56.268037274967064,
+    "nlw": 108705.34657225439,
+    "market": 319302.35552301316
+   }
+  ]
+ },
+ "ops": {
+  "price_in": 1.5,
+  "price_out": 7.5,
+  "users": 500,
+  "rows": [
+   {
+    "name": "video recipe",
+    "tokens_in": 3990,
+    "tokens_out": 2000,
+    "unit_usd": 0.020984999999999997,
+    "requests": 4000,
+    "month_usd": 83.93999999999998
+   },
+   {
+    "name": "mood ideas",
+    "tokens_in": 219,
+    "tokens_out": 490,
+    "unit_usd": 0.0040035,
+    "requests": 4000,
+    "month_usd": 16.014
+   },
+   {
+    "name": "idea recipe (prefetch or tap)",
+    "tokens_in": 2160,
+    "tokens_out": 1600,
+    "unit_usd": 0.01524,
+    "requests": 4000,
+    "month_usd": 60.96
+   },
+   {
+    "name": "nearby search",
+    "tokens_in": 902,
+    "tokens_out": 4490,
+    "unit_usd": 0.035028000000000004,
+    "requests": 2000,
+    "month_usd": 70.05600000000001
+   }
+  ],
+  "maps_grounded": 2000,
+  "maps_usd": 0.0,
+  "ai_month_usd": 230.97,
+  "apple_usd_year": 99,
+  "play_usd_once": 25
+ }
+}
