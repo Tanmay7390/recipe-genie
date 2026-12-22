@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>614300479204-8nhf9plcl51pcsuge2a2au8li5610bf8.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.614300479204-8nhf9plcl51pcsuge2a2au8li5610bf8</string>
+	<key>API_KEY</key>
+	<string>AIzaSyA3lzhzp9wlveJSFF6zuoUFjhCxh5y0Y5U</string>
+	<key>GCM_SENDER_ID</key>
+	<string>614300479204</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.recipegenie.recipeGenie</string>
+	<key>PROJECT_ID</key>
+	<string>recipe-genie-169c4</string>
+	<key>STORAGE_BUCKET</key>
+	<string>recipe-genie-169c4.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:614300479204:ios:cf2306157d2bc6c548c6f1</string>
+</dict>
+</plist>

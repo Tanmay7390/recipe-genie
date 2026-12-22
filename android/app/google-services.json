@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "614300479204",
+    "project_id": "recipe-genie-169c4",
+    "storage_bucket": "recipe-genie-169c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614300479204:android:c8983abee8ca5a8548c6f1",
+        "android_client_info": {
+          "package_name": "com.recipegenie.recipe_genie"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "614300479204-9tgnduoo015mm3av6efi7eie7bj1p36e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLBAz6E9jJY6Fb0TgNVuC4xUbTDzuzpas"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "614300479204-9tgnduoo015mm3av6efi7eie7bj1p36e.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "614300479204-8nhf9plcl51pcsuge2a2au8li5610bf8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.recipegenie.recipeGenie"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

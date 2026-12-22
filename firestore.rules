@@ -1,0 +1,48 @@
+rules_version = '2';
+
+// Owner-only access (BR3). Every document lives under users/{uid}, and only
+// the signed-in owner can read or write it. Anything else is denied.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    match /users/{uid} {
+      allow read, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(
+             ['name', 'email', 'healthConsent', 'consentUpdatedAt', 'setupComplete',
+              'settings', 'createdAt', 'updatedAt']);
+
+      // Health data (UK GDPR special category): only stored once the user has
+      // agreed to it.
+      match /private/{docId} {
+        allow read, delete: if isOwner(uid);
+        allow write: if isOwner(uid)
+          && get(/databases/$(database)/documents/users/$(uid)).data.healthConsent == true;
+      }
+
+      match /meals/{mealId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && get(/databases/$(database)/documents/users/$(uid)).data.healthConsent == true
+          && request.resource.data.calories is int
+          && request.resource.data.calories >= 0
+          && request.resource.data.calories < 20000;
+      }
+
+      match /recipes/{recipeId} {
+        allow read, write: if isOwner(uid);
+      }
+
+      match /sessions/{sessionId} {
+        allow read, write: if isOwner(uid);
+      }
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
