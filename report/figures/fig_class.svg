@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="1250" viewBox="0 0 1760 1250"><defs><marker id="arrow-e2672a" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e2672a"/></marker><marker id="open-e2672a" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#e2672a" stroke-width="1.6"/></marker><marker id="tri-e2672a" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M1,1 L13,7 L1,13 z" fill="#ffffff" stroke="#e2672a" stroke-width="1.4"/></marker><marker id="diamond-e2672a" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#e2672a" stroke="#e2672a" stroke-width="1"/></marker><marker id="odiamond-e2672a" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto-start-reverse"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#e2672a" stroke-width="1.2"/></marker><marker id="arrow-6a4ce2" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker><marker id="open-6a4ce2" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#6a4ce2" stroke-width="1.6"/></marker><marker id="tri-6a4ce2" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M1,1 L13,7 L1,13 z" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.4"/></marker><marker id="diamond-6a4ce2" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#6a4ce2" stroke="#6a4ce2" stroke-width="1"/></marker><marker id="odiamond-6a4ce2" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto-start-reverse"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.2"/></marker><marker id="arrow-8c959f" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8c959f"/></marker><marker id="open-8c959f" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#8c959f" stroke-width="1.6"/></marker><marker id="tri-8c959f" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M1,1 L13,7 L1,13 z" fill="#ffffff" stroke="#8c959f" stroke-width="1.4"/></marker><marker id="diamond-8c959f" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#8c959f" stroke="#8c959f" stroke-width="1"/></marker><marker id="odiamond-8c959f" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto-start-reverse"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#8c959f" stroke-width="1.2"/></marker><marker id="arrow-4f5761" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f5761"/></marker><marker id="open-4f5761" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#4f5761" stroke-width="1.6"/></marker><marker id="tri-4f5761" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M1,1 L13,7 L1,13 z" fill="#ffffff" stroke="#4f5761" stroke-width="1.4"/></marker><marker id="diamond-4f5761" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#4f5761" stroke="#4f5761" stroke-width="1"/></marker><marker id="odiamond-4f5761" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto-start-reverse"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#4f5761" stroke-width="1.2"/></marker><marker id="arrow-00a37f" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00a37f"/></marker><marker id="open-00a37f" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#00a37f" stroke-width="1.6"/></marker><marker id="tri-00a37f" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M1,1 L13,7 L1,13 z" fill="#ffffff" stroke="#00a37f" stroke-width="1.4"/></marker><marker id="diamond-00a37f" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#00a37f" stroke="#00a37f" stroke-width="1"/></marker><marker id="odiamond-00a37f" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto-start-reverse"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#00a37f" stroke-width="1.2"/></marker><marker id="arrow-257de0" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="open-257de0" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#257de0" stroke-width="1.6"/></marker><marker id="tri-257de0" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M1,1 L13,7 L1,13 z" fill="#ffffff" stroke="#257de0" stroke-width="1.4"/></marker><marker id="diamond-257de0" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#257de0" stroke="#257de0" stroke-width="1"/></marker><marker id="odiamond-257de0" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto-start-reverse"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#257de0" stroke-width="1.2"/></marker><marker id="arrow-1f2328" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker><marker id="open-1f2328" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#1f2328" stroke-width="1.6"/></marker><marker id="tri-1f2328" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M1,1 L13,7 L1,13 z" fill="#ffffff" stroke="#1f2328" stroke-width="1.4"/></marker><marker id="diamond-1f2328" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#1f2328" stroke="#1f2328" stroke-width="1"/></marker><marker id="odiamond-1f2328" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto-start-reverse"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#1f2328" stroke-width="1.2"/></marker><marker id="arrow-d03b3c" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d03b3c"/></marker><marker id="open-d03b3c" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#d03b3c" stroke-width="1.6"/></marker><marker id="tri-d03b3c" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M1,1 L13,7 L1,13 z" fill="#ffffff" stroke="#d03b3c" stroke-width="1.4"/></marker><marker id="diamond-d03b3c" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#d03b3c" stroke="#d03b3c" stroke-width="1"/></marker><marker id="odiamond-d03b3c" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="15" markerHeight="10" orient="auto-start-reverse"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#d03b3c" stroke-width="1.2"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/><text x="30" y="32" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#1f2328">UML class diagram: main services and domain model (as implemented in lib/)</text>
+<rect x="30" y="60" width="330" height="246.57" rx="6" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.4"/>
+<rect x="30" y="60" width="330" height="46" rx="6" fill="#f0edfc" stroke="#6a4ce2" stroke-width="1.4"/>
+<text x="195.0" y="77" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#4f5761" font-style="italic">«ChangeNotifier»</text>
+<text x="195.0" y="96" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">AppState</text>
+<text x="40" y="123.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">- repo: UserRepository?</text>
+<text x="40" y="139.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">- genie: GenieService</text>
+<text x="40" y="155.24" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">- places: PlaceFinder</text>
+<text x="40" y="171.11" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ profile: DietProfile</text>
+<text x="40" y="186.98000000000002" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ saved, history: List&lt;RecipeRecord&gt;</text>
+<text x="40" y="202.85000000000002" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ hasConsent: bool</text>
+<line x1="30" y1="211.22000000000003" x2="360" y2="211.22000000000003" stroke="#6a4ce2" stroke-width="1.1"/>
+<text x="40" y="228.72000000000003" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ signUp() / signIn() / signOut()</text>
+<text x="40" y="244.59000000000003" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ setConsent(value)</text>
+<text x="40" y="260.46000000000004" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ upsertAllergy(a) / removeAllergy(x)</text>
+<text x="40" y="276.33000000000004" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ deleteHealthData()</text>
+<text x="40" y="292.20000000000005" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ deleteAccount(password)</text>
+<rect x="400" y="60" width="400" height="214.82999999999998" rx="6" fill="#ffffff" stroke="#00a37f" stroke-width="1.4"/>
+<rect x="400" y="60" width="400" height="46" rx="6" fill="#e5f6f1" stroke="#00a37f" stroke-width="1.4"/>
+<text x="600.0" y="77" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#4f5761" font-style="italic">«service»</text>
+<text x="600.0" y="96" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">GenieService</text>
+<text x="410" y="123.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">- config: GenieConfig</text>
+<text x="410" y="139.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">- resolver: LinkResolver</text>
+<text x="410" y="155.24" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">- _ideaPrefetch: Map&lt;String, Future&lt;Recipe&gt;&gt;</text>
+<line x1="400" y1="163.61" x2="800" y2="163.61" stroke="#00a37f" stroke-width="1.1"/>
+<text x="410" y="181.11" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ fromVideo(link, profile): Future&lt;Recipe&gt;</text>
+<text x="410" y="196.98000000000002" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ fromPhoto(bytes, profile): Future&lt;Recipe&gt;</text>
+<text x="410" y="212.85000000000002" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ suggestByMood(text, profile): Future&lt;MoodResult&gt;</text>
+<text x="410" y="228.72000000000003" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ prefetchIdea(idea, text, profile)</text>
+<text x="410" y="244.59000000000003" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ recipeForIdea(idea, text, profile): Future&lt;Recipe&gt;</text>
+<text x="410" y="260.46000000000004" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">- _generate(content, tools): Future&lt;Map&gt;</text>
+<rect x="840" y="60" width="410" height="135.48" rx="6" fill="#ffffff" stroke="#00a37f" stroke-width="1.4"/>
+<rect x="840" y="60" width="410" height="46" rx="6" fill="#e5f6f1" stroke="#00a37f" stroke-width="1.4"/>
+<text x="1045.0" y="77" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#4f5761" font-style="italic">«service»</text>
+<text x="1045.0" y="96" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">AllergyChecker</text>
+<line x1="840" y1="116.0" x2="1250" y2="116.0" stroke="#00a37f" stroke-width="1.1"/>
+<text x="850" y="133.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ check(recipe, profile): List&lt;AllergyWarning&gt;</text>
+<text x="850" y="149.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ safeSwapsFor(recipe, ing, clash, avoid): List&lt;SafeSwap&gt;</text>
+<text x="850" y="165.24" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ applySwaps(recipe, chosen): Recipe</text>
+<text x="850" y="181.11" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ hasSevere(recipe, profile): bool</text>
+<rect x="840" y="262" width="410" height="119.61" rx="6" fill="#ffffff" stroke="#00a37f" stroke-width="1.4"/>
+<rect x="840" y="262" width="410" height="46" rx="6" fill="#e5f6f1" stroke="#00a37f" stroke-width="1.4"/>
+<text x="1045.0" y="279" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#4f5761" font-style="italic">«utility»</text>
+<text x="1045.0" y="298" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">AllergenLexicon</text>
+<text x="850" y="325.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">- _keywords, _exclusions, _freeFrom</text>
+<line x1="840" y1="333.87" x2="1250" y2="333.87" stroke="#00a37f" stroke-width="1.1"/>
+<text x="850" y="351.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ detect(name): Set&lt;Allergen&gt;  {static}</text>
+<text x="850" y="367.24" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ allergensOf(i): Set&lt;Allergen&gt;  {static}</text>
+<rect x="1290" y="60" width="440" height="167.21999999999997" rx="6" fill="#ffffff" stroke="#00a37f" stroke-width="1.4"/>
+<rect x="1290" y="60" width="440" height="46" rx="6" fill="#e5f6f1" stroke="#00a37f" stroke-width="1.4"/>
+<text x="1510.0" y="77" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#4f5761" font-style="italic">«service»</text>
+<text x="1510.0" y="96" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">PlaceFinder</text>
+<text x="1300" y="123.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">- _cache: Map&lt;String, (DateTime, PlaceResult)&gt;</text>
+<text x="1300" y="139.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">- _inFlight: Map&lt;String, Future&lt;PlaceResult&gt;&gt;</text>
+<line x1="1290" y1="147.74" x2="1730" y2="147.74" stroke="#00a37f" stroke-width="1.1"/>
+<text x="1300" y="165.24" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ findShops(area, missing): Future&lt;PlaceResult&gt;</text>
+<text x="1300" y="181.11" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ findRestaurants(area, dish): Future&lt;PlaceResult&gt;</text>
+<text x="1300" y="196.98000000000002" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ directionsUri(place): Uri</text>
+<text x="1300" y="212.85000000000002" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ clearCache()</text>
+<rect x="30" y="400" width="330" height="198.95999999999998" rx="6" fill="#ffffff" stroke="#00a37f" stroke-width="1.4"/>
+<rect x="30" y="400" width="330" height="46" rx="6" fill="#e5f6f1" stroke="#00a37f" stroke-width="1.4"/>
+<text x="195.0" y="417" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#4f5761" font-style="italic">«repository»</text>
+<text x="195.0" y="436" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">UserRepository</text>
+<text x="40" y="463.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">- uid: String</text>
+<line x1="30" y1="471.87" x2="360" y2="471.87" stroke="#00a37f" stroke-width="1.1"/>
+<text x="40" y="489.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ setConsent(value)</text>
+<text x="40" y="505.24" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ saveDiet(profile)</text>
+<text x="40" y="521.11" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ recordOpened(recipe)</text>
+<text x="40" y="536.98" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ finishCooking(recipe, rating, save)</text>
+<text x="40" y="552.85" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ logMeal(recipe, slot)</text>
+<text x="40" y="568.72" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ deleteHealthData()</text>
+<text x="40" y="584.59" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ deleteEverything()</text>
+<rect x="400" y="400" width="300" height="103.74" rx="6" fill="#ffffff" stroke="#00a37f" stroke-width="1.4"/>
+<rect x="400" y="400" width="300" height="46" rx="6" fill="#e5f6f1" stroke="#00a37f" stroke-width="1.4"/>
+<text x="550.0" y="417" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#4f5761" font-style="italic">«service»</text>
+<text x="550.0" y="436" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">LinkParser / LinkResolver</text>
+<line x1="400" y1="456.0" x2="700" y2="456.0" stroke="#00a37f" stroke-width="1.1"/>
+<text x="410" y="473.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ parse(text): VideoLink?  {static}</text>
+<text x="410" y="489.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ resolve(link): Future&lt;VideoMeta&gt;</text>
+<rect x="1290" y="330" width="440" height="157.08999999999997" rx="6" fill="#ffffff" stroke="#c98a04" stroke-width="1.4"/>
+<rect x="1290" y="330" width="440" height="30" rx="6" fill="#fff6e0" stroke="#c98a04" stroke-width="1.4"/>
+<text x="1510.0" y="350" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">Place</text>
+<text x="1300" y="377.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">name, address: String</text>
+<text x="1300" y="393.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">kind: PlaceKind</text>
+<text x="1300" y="409.24" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">distanceKm, rating: double?</text>
+<text x="1300" y="425.11" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">openingHours, cuisine: String?</text>
+<text x="1300" y="440.98" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">openNow: bool?</text>
+<text x="1300" y="456.85" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">stocks: List&lt;String&gt;</text>
+<text x="1300" y="472.72" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">mapsUri: Uri?</text>
+<rect x="30" y="700" width="300" height="109.47999999999999" rx="6" fill="#ffffff" stroke="#c98a04" stroke-width="1.4"/>
+<rect x="30" y="700" width="300" height="30" rx="6" fill="#fff6e0" stroke="#c98a04" stroke-width="1.4"/>
+<text x="180.0" y="720" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">DietProfile</text>
+<text x="40" y="747.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">dietType: DietType</text>
+<text x="40" y="763.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">dailyCalorieGoal: int</text>
+<text x="40" y="779.24" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">routine: MealRoutine</text>
+<text x="40" y="795.11" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">allergies: List&lt;Allergy&gt;</text>
+<rect x="660" y="640" width="380" height="182.95999999999998" rx="6" fill="#ffffff" stroke="#c98a04" stroke-width="1.4"/>
+<rect x="660" y="640" width="380" height="30" rx="6" fill="#fff6e0" stroke="#c98a04" stroke-width="1.4"/>
+<text x="850.0" y="660" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">Recipe</text>
+<text x="670" y="687.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">id, title, cuisine: String</text>
+<text x="670" y="703.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">servings, totalMinutes: int</text>
+<text x="670" y="719.24" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">difficulty: Difficulty</text>
+<text x="670" y="735.11" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">nutrition: Nutrition</text>
+<text x="670" y="750.98" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">source: RecipeSource</text>
+<text x="670" y="766.85" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">ingredients: List&lt;RecipeIngredient&gt;</text>
+<text x="670" y="782.72" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">steps: List&lt;RecipeStep&gt;</text>
+<line x1="660" y1="791.09" x2="1040" y2="791.09" stroke="#c98a04" stroke-width="1.1"/>
+<text x="670" y="808.59" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">+ toJson() / fromJson(json)</text>
+<rect x="1090" y="640" width="300" height="109.47999999999999" rx="6" fill="#ffffff" stroke="#c98a04" stroke-width="1.4"/>
+<rect x="1090" y="640" width="300" height="30" rx="6" fill="#fff6e0" stroke="#c98a04" stroke-width="1.4"/>
+<text x="1240.0" y="660" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">RecipeSource</text>
+<text x="1100" y="687.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">kind: SourceKind</text>
+<text x="1100" y="703.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">platform: SourcePlatform?</text>
+<text x="1100" y="719.24" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">url, creator: String?</text>
+<text x="1100" y="735.11" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">inputMode: InputMode</text>
+<rect x="1440" y="640" width="290" height="109.47999999999999" rx="6" fill="#ffffff" stroke="#c98a04" stroke-width="1.4"/>
+<rect x="1440" y="640" width="290" height="30" rx="6" fill="#fff6e0" stroke="#c98a04" stroke-width="1.4"/>
+<text x="1585.0" y="660" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">AllergyWarning</text>
+<text x="1450" y="687.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">item: RecipeIngredient</text>
+<text x="1450" y="703.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">allergen: Allergen</text>
+<text x="1450" y="719.24" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">severity: Severity</text>
+<text x="1450" y="735.11" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">swaps: List&lt;SafeSwap&gt;</text>
+<rect x="30" y="930" width="300" height="77.74" rx="6" fill="#ffffff" stroke="#c98a04" stroke-width="1.4"/>
+<rect x="30" y="930" width="300" height="30" rx="6" fill="#fff6e0" stroke="#c98a04" stroke-width="1.4"/>
+<text x="180.0" y="950" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">Allergy</text>
+<text x="40" y="977.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">allergen: Allergen</text>
+<text x="40" y="993.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">severity: Severity</text>
+<rect x="360" y="880" width="250" height="125.47999999999999" rx="6" fill="#ffffff" stroke="#c98a04" stroke-width="1.4"/>
+<rect x="360" y="880" width="250" height="46" rx="6" fill="#fff6e0" stroke="#c98a04" stroke-width="1.4"/>
+<text x="485.0" y="897" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#4f5761" font-style="italic">«enumeration»</text>
+<text x="485.0" y="916" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">Allergen</text>
+<text x="370" y="943.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">peanuts, treeNuts, milk, eggs,</text>
+<text x="370" y="959.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">gluten, soya, fish, crustaceans,</text>
+<text x="370" y="975.24" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">molluscs, sesame, mustard,</text>
+<text x="370" y="991.11" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">celery, lupin, sulphites</text>
+<rect x="660" y="960" width="300" height="93.61" rx="6" fill="#ffffff" stroke="#c98a04" stroke-width="1.4"/>
+<rect x="660" y="960" width="300" height="30" rx="6" fill="#fff6e0" stroke="#c98a04" stroke-width="1.4"/>
+<text x="810.0" y="980" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">RecipeIngredient</text>
+<text x="670" y="1007.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">ingredient: Ingredient</text>
+<text x="670" y="1023.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">quantity: double</text>
+<text x="670" y="1039.24" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">unit: String</text>
+<rect x="1090" y="870" width="300" height="93.61" rx="6" fill="#ffffff" stroke="#c98a04" stroke-width="1.4"/>
+<rect x="1090" y="870" width="300" height="30" rx="6" fill="#fff6e0" stroke="#c98a04" stroke-width="1.4"/>
+<text x="1240.0" y="890" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">RecipeStep</text>
+<text x="1100" y="917.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">instruction: String</text>
+<text x="1100" y="933.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">durationSec: int</text>
+<text x="1100" y="949.24" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">videoTimestampSec: int?</text>
+<rect x="1440" y="890" width="290" height="77.74" rx="6" fill="#ffffff" stroke="#c98a04" stroke-width="1.4"/>
+<rect x="1440" y="890" width="290" height="30" rx="6" fill="#fff6e0" stroke="#c98a04" stroke-width="1.4"/>
+<text x="1585.0" y="910" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">SafeSwap</text>
+<text x="1450" y="937.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">replacement: Ingredient</text>
+<text x="1450" y="953.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">why: String</text>
+<rect x="660" y="1120" width="300" height="77.74" rx="6" fill="#ffffff" stroke="#c98a04" stroke-width="1.4"/>
+<rect x="660" y="1120" width="300" height="30" rx="6" fill="#fff6e0" stroke="#c98a04" stroke-width="1.4"/>
+<text x="810.0" y="1140" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1f2328">Ingredient</text>
+<text x="670" y="1167.5" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">id, name: String</text>
+<text x="670" y="1183.37" font-family="Menlo, monospace" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">allergens: Set&lt;Allergen&gt;</text>
+<line x1="360" y1="120" x2="398" y2="120" stroke="#4f5761" stroke-width="1.3" marker-end="url(#open-4f5761)"/>
+<line x1="195" y1="306.57" x2="195" y2="398" stroke="#4f5761" stroke-width="1.3" marker-end="url(#open-4f5761)"/>
+<polyline points="195,60 195,42 1510,42 1510,58" fill="none" stroke="#4f5761" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#open-4f5761)"/>
+<line x1="800" y1="120" x2="838" y2="120" stroke="#4f5761" stroke-width="1.3" marker-end="url(#open-4f5761)"/>
+<line x1="550" y1="274.83" x2="550" y2="398" stroke="#4f5761" stroke-width="1.3" marker-end="url(#open-4f5761)"/>
+<line x1="1045" y1="195.48" x2="1045" y2="260" stroke="#4f5761" stroke-width="1.3" marker-end="url(#open-4f5761)"/>
+<rect x="1028.3" y="221.0" width="33.3" height="18.0" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="1045.0" y="234" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#4f5761" font-style="italic">uses</text>
+<line x1="1510" y1="227.21999999999997" x2="1510" y2="328" stroke="#4f5761" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#open-4f5761)"/>
+<rect x="1478.8" y="272.0" width="62.5" height="18.0" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="1510.0" y="285" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#4f5761" font-style="italic">«returns»</text>
+<line x1="760" y1="274.83" x2="760" y2="638" stroke="#4f5761" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#open-4f5761)"/>
+<rect x="728.8" y="588.0" width="62.5" height="18.0" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="760.0" y="601" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#4f5761" font-style="italic">«creates»</text>
+<polyline points="1250,180 1270,180 1270,600 1585,600 1585,638" fill="none" stroke="#4f5761" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#open-4f5761)"/>
+<rect x="1398.8" y="592.0" width="62.5" height="18.0" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="1430.0" y="605" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#4f5761" font-style="italic">«creates»</text>
+<line x1="180" y1="598.96" x2="180" y2="698" stroke="#4f5761" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#open-4f5761)"/>
+<rect x="147.1" y="640.0" width="65.8" height="18.0" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="180.0" y="653" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#4f5761" font-style="italic">«persists»</text>
+<line x1="180" y1="809.48" x2="180" y2="928" stroke="#4f5761" stroke-width="1.3" marker-end="url(#open-4f5761)" marker-start="url(#diamond-4f5761)"/>
+<text x="188" y="922" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#4f5761">0..*</text>
+<line x1="330" y1="968" x2="358" y2="968" stroke="#4f5761" stroke-width="1.3" marker-end="url(#open-4f5761)"/>
+<line x1="800" y1="822.96" x2="800" y2="958" stroke="#4f5761" stroke-width="1.3" marker-end="url(#open-4f5761)" marker-start="url(#diamond-4f5761)"/>
+<text x="808" y="950" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#4f5761">1..*</text>
+<polyline points="1040,800 1240,800 1240,868" fill="none" stroke="#4f5761" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#open-4f5761)" marker-start="url(#diamond-4f5761)"/>
+<text x="1248" y="862" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#4f5761">1..*</text>
+<line x1="1040" y1="690" x2="1088" y2="690" stroke="#4f5761" stroke-width="1.3" marker-end="url(#open-4f5761)" marker-start="url(#diamond-4f5761)"/>
+<line x1="810" y1="1053.61" x2="810" y2="1118" stroke="#4f5761" stroke-width="1.3" marker-end="url(#open-4f5761)"/>
+<polyline points="660,1160 485,1160 485,1007.48" fill="none" stroke="#4f5761" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#open-4f5761)"/>
+<text x="494" y="1030" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#4f5761">0..*</text>
+<line x1="1585" y1="749.48" x2="1585" y2="888" stroke="#4f5761" stroke-width="1.3" marker-end="url(#open-4f5761)" marker-start="url(#diamond-4f5761)"/>
+<text x="1592" y="882" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#4f5761">0..*</text>
+<polyline points="1585,967.74 1585,1172 962,1172" fill="none" stroke="#4f5761" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#open-4f5761)"/>
+<polyline points="1440,735 1415,735 1415,1010 962,1010" fill="none" stroke="#4f5761" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#open-4f5761)"/>
+<rect x="30" y="1040" width="290" height="190" rx="8" fill="#ffffff" stroke="#8c959f" stroke-width="1.0"/>
+<text x="46" y="1064" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" fill="#1f2328">Notation</text>
+<line x1="46" y1="1086" x2="110" y2="1086" stroke="#4f5761" stroke-width="1.3" marker-end="url(#open-4f5761)"/>
+<text x="120" y="1090" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">association / uses</text>
+<line x1="46" y1="1112" x2="110" y2="1112" stroke="#4f5761" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#open-4f5761)"/>
+<text x="120" y="1116" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">dependency</text>
+<line x1="46" y1="1138" x2="110" y2="1138" stroke="#4f5761" stroke-width="1.3" marker-start="url(#diamond-4f5761)"/>
+<text x="120" y="1142" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">composition</text>
+<rect x="46" y="1158" width="18" height="14" rx="3" fill="#e5f6f1" stroke="#00a37f" stroke-width="1"/>
+<text x="72" y="1170" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">service / repository</text>
+<rect x="46" y="1182" width="18" height="14" rx="3" fill="#fff6e0" stroke="#c98a04" stroke-width="1"/>
+<text x="72" y="1194" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">domain model</text>
+<rect x="46" y="1206" width="18" height="14" rx="3" fill="#f0edfc" stroke="#6a4ce2" stroke-width="1"/>
+<text x="72" y="1218" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" fill="#1f2328">application state</text></svg>

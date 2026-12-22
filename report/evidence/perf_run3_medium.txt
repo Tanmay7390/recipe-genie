@@ -1,0 +1,34 @@
+PERF|places-pass|A-current/low|1|5.42|grounded=0 in=902 out=480 think=null tool=null
+PERF|places-pass|B-search-first/low|2|8.03|grounded=0 in=909 out=583 think=575 tool=null
+PERF|places-pass|B-search-first/low|3|8.04|grounded=0 in=909 out=697 think=473 tool=null
+PERF|places-pass|B-search-first/low|1|8.06|grounded=5 in=909 out=434 think=991 tool=null
+PERF|places-pass|A-current/low|2|8.70|grounded=0 in=902 out=620 think=654 tool=null
+PERF|places-pass|B-search-first/low|4|8.95|grounded=0 in=909 out=902 think=479 tool=null
+PERF|places-pass|A-current/low|3|9.97|grounded=0 in=902 out=620 think=1035 tool=null
+PERF|places-pass|A-current/low|4|10.28|grounded=6 in=902 out=743 think=1055 tool=null
+PERF|places-pass|A-current/default|1|40.82|grounded=6 in=902 out=990 think=6780 tool=null
+PERF|places-pass|A-current/default|2|42.40|grounded=6 in=902 out=985 think=6986 tool=null
+Places usage (first): in=902 out=813 think=3442 tool=null grounded=6
+PERF|shops-e2e|app-defaults|1|17.86|6 places, 6 linked
+Places usage (first): in=902 out=719 think=4412 tool=null grounded=6
+PERF|shops-e2e|app-defaults|2|25.38|6 places, 6 linked
+Places usage (first): in=902 out=792 think=3499 tool=null grounded=6
+PERF|shops-e2e|app-defaults|3|18.45|6 places, 6 linked
+PERF|shops-e2e|cache-hit|1|0.00|6 places
+PERF|video|default|1|5.91|"Spicy Indo-Chinese Penne Pasta" 12 ingr 9 steps
+PERF|video|default|2|7.25|"Spicy Soy Garlic Penne Pasta" 10 ingr 6 steps
+PERF|video|default|3|7.92|"Spicy Indo-Chinese Chilli Penne Pasta" 10 ingr 10 steps
+PERF|idea|default|1|8.70|"Creamy Tomato and Spinach Penne" 10 ingr 11 steps
+PERF|idea|default|2|7.13|"Creamy Tomato and Spinach Penne" 10 ingr 11 steps
+PERF|idea|default|3|8.82|"Creamy Tomato and Spinach Penne" 9 ingr 11 steps
+PERF|video|low|1|9.46|"Spicy Indo-Chinese Penne Pasta" 12 ingr 7 steps
+PERF|video|low|2|6.14|"Spicy Indo-Chinese Chilli Pasta" 11 ingr 8 steps
+PERF|video|low|3|6.14|"Spicy Indo-Chinese Penne Pasta" 13 ingr 8 steps
+PERF|idea|low|1|6.83|"Creamy Tomato and Spinach Penne" 8 ingr 8 steps
+PERF|idea|low|2|8.03|"Creamy Tomato and Spinach Penne" 9 ingr 10 steps
+PERF|idea|low|3|9.97|"Creamy Tomato and Spinach Penne" 9 ingr 10 steps
+PERF|mood|app-defaults|1|2.19|Spicy Bean and Avocado Quesadillas 15m; Chilli Garlic Noodles with Tofu 15m; Spicy Chickpea and Spinach Curry 20m
+PERF|mood|app-defaults|2|2.04|Spicy Bean and Avocado Quesadillas 15m; Spicy Tofu and Noodle Stir-Fry 20m; Spicy Chickpea and Spinach Curry 20m
+PERF|mood|app-defaults|3|1.99|Spicy Bean and Avocado Quesadillas 15m; Chilli Garlic Noodles 12m; Spiced Paneer and Pepper Wrap 18m
+PERF|idea-tap|prefetched-after-5s|1|0.00|"Spicy Bean and Avocado Quesadillas"
+03:39 +2: All tests passed!

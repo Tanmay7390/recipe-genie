@@ -1,0 +1,12 @@
+SECURITY: AT1.1 account A created
+SECURITY: F1.4 diet write before consent: denied (permission-denied)
+SECURITY: AT1.3 allergy saved after consent
+SECURITY: AT1.2 duplicate email rejected (email-already-in-use)
+SECURITY: BR3 user B reads A's profile: denied (permission-denied)
+SECURITY: BR3 user B reads A's allergies: denied (permission-denied)
+SECURITY: BR3 user B overwrites A's allergies: denied (permission-denied)
+SECURITY: BR3 user B lists A's recipes: denied (permission-denied)
+SECURITY: NF3 signed-out read of A's profile: denied (permission-denied)
+SECURITY: AT1.5 health data erased: diet exists=false, meals=0, consent=false
+SECURITY: cleanup OK
+00:11 +1: All tests passed!

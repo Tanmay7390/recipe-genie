@@ -1,0 +1,1817 @@
+{
+ "runs": {
+  "lowfirst_1": [
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 2,
+    "seconds": 5.4,
+    "detail": "grounded=0 in=909 out=481 think=387 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 4,
+    "seconds": 5.61,
+    "detail": "grounded=0 in=909 out=569 think=383 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 3,
+    "seconds": 5.99,
+    "detail": "grounded=0 in=902 out=463 think=510 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 1,
+    "seconds": 6.64,
+    "detail": "grounded=0 in=902 out=477 think=704 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 3,
+    "seconds": 6.77,
+    "detail": "grounded=8 in=909 out=694 think=428 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 4,
+    "seconds": 7.76,
+    "detail": "grounded=0 in=902 out=731 think=647 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 2,
+    "seconds": 7.96,
+    "detail": "grounded=0 in=902 out=610 think=795 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 1,
+    "seconds": 8.73,
+    "detail": "grounded=0 in=909 out=752 think=890 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/default",
+    "trial": 2,
+    "seconds": 36.28,
+    "detail": "grounded=6 in=902 out=1061 think=6334 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/default",
+    "trial": 1,
+    "seconds": 38.48,
+    "detail": "grounded=6 in=902 out=926 think=7219 tool=null"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 1,
+    "seconds": 47.9,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 2,
+    "seconds": 49.81,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 3,
+    "seconds": 48.92,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "cache-hit",
+    "trial": 1,
+    "seconds": 0.0,
+    "detail": "6 places"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 1,
+    "seconds": 6.03,
+    "detail": "\"Spicy Indo-Chinese Chilli Pasta\" 12 ingr 8 steps"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 2,
+    "seconds": 9.46,
+    "detail": "\"Spicy Soy Vegetable Penne\" 10 ingr 8 steps"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 3,
+    "seconds": 8.77,
+    "detail": "\"Spicy Soy Garlic Penne Pasta\" 11 ingr 7 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 1,
+    "seconds": 13.18,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 9 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 2,
+    "seconds": 6.92,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 7 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 3,
+    "seconds": 6.42,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 10 ingr 11 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 1,
+    "seconds": 7.58,
+    "detail": "\"Spicy Indo-Chinese Penne Pasta\" 10 ingr 9 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 2,
+    "seconds": 7.33,
+    "detail": "\"Spicy Indo-Chinese Veg Penne\" 11 ingr 7 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 3,
+    "seconds": 7.74,
+    "detail": "\"Indo-Chinese Chilli Garlic Pasta\" 10 ingr 7 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 1,
+    "seconds": 6.15,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 9 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 2,
+    "seconds": 7.84,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 10 ingr 10 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 3,
+    "seconds": 17.41,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 9 steps"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 1,
+    "seconds": 2.28,
+    "detail": "Quick Veggie Dan Dan Noodles 15m; Fiery Black Bean Tacos 12m; Spicy Chickpea and Spinach Curry 18m"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 2,
+    "seconds": 1.91,
+    "detail": "Spicy Bean and Sweetcorn Quesadillas 15m; Speedy Chilli Garlic Noodles 12m; Spicy Tofu and Spinach Fried Rice 20m"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 3,
+    "seconds": 1.85,
+    "detail": "Spicy Bean and Avocado Tacos 15m; Chilli Garlic Noodles 12m; Spicy Chickpea Curry 20m"
+   },
+   {
+    "task": "idea-tap",
+    "config": "prefetched-after-5s",
+    "trial": 1,
+    "seconds": 1.67,
+    "detail": "\"Spicy Bean and Avocado Tacos\""
+   }
+  ],
+  "medium_2": [
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 1,
+    "seconds": 6.24,
+    "detail": "grounded=3 in=909 out=406 think=634 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 4,
+    "seconds": 6.42,
+    "detail": "grounded=0 in=909 out=377 think=581 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 4,
+    "seconds": 8.38,
+    "detail": "grounded=0 in=902 out=535 think=538 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 2,
+    "seconds": 8.61,
+    "detail": "grounded=0 in=909 out=650 think=531 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 1,
+    "seconds": 9.1,
+    "detail": "grounded=0 in=902 out=863 think=915 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 3,
+    "seconds": 9.09,
+    "detail": "grounded=0 in=902 out=638 think=794 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 2,
+    "seconds": 9.85,
+    "detail": "grounded=0 in=902 out=989 think=752 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 3,
+    "seconds": 10.91,
+    "detail": "grounded=0 in=909 out=864 think=845 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/default",
+    "trial": 1,
+    "seconds": 37.22,
+    "detail": "grounded=6 in=902 out=976 think=6285 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/default",
+    "trial": 2,
+    "seconds": 41.87,
+    "detail": "grounded=6 in=902 out=994 think=7465 tool=null"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 1,
+    "seconds": 19.09,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 2,
+    "seconds": 17.48,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 3,
+    "seconds": 30.12,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "cache-hit",
+    "trial": 1,
+    "seconds": 0.0,
+    "detail": "6 places"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 1,
+    "seconds": 10.51,
+    "detail": "\"Spicy Soy Garlic Penne\" 11 ingr 10 steps"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 2,
+    "seconds": 9.1,
+    "detail": "\"Chilli Garlic Soy Pasta\" 11 ingr 10 steps"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 3,
+    "seconds": 6.55,
+    "detail": "\"Spicy Indo-Chinese Veg Penne Pasta\" 11 ingr 8 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 1,
+    "seconds": 10.07,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 11 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 2,
+    "seconds": 4.96,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 10 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 3,
+    "seconds": 8.32,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 8 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 1,
+    "seconds": 6.37,
+    "detail": "\"Spicy Indo-Chinese Penne Pasta\" 12 ingr 8 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 2,
+    "seconds": 7.15,
+    "detail": "\"Spicy Indo-Chinese Chilli Penne Pasta\" 10 ingr 9 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 3,
+    "seconds": 8.44,
+    "detail": "\"Indo-Chinese Masala Penne Pasta\" 12 ingr 8 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 1,
+    "seconds": 10.62,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 10 ingr 9 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 2,
+    "seconds": 6.07,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 10 ingr 11 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 3,
+    "seconds": 15.13,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 8 ingr 9 steps"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 1,
+    "seconds": 2.25,
+    "detail": "Spicy Bean and Avocado Quesadillas 15m; Quick Spicy Tofu Stir-Fry 20m; Spicy Chickpea and Spinach Curry 15m"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 2,
+    "seconds": 2.14,
+    "detail": "Quick Spicy Tofu Noodles 15m; Spicy Bean and Cheese Quesadilla 12m; Spicy Coconut Chickpea Curry 18m"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 3,
+    "seconds": 2.15,
+    "detail": "Quick Spicy Chickpea Curry 15m; Spicy Tofu Noodles 20m; Spicy Black Bean Quesadillas 15m"
+   },
+   {
+    "task": "idea-tap",
+    "config": "prefetched-after-5s",
+    "trial": 1,
+    "seconds": 0.5,
+    "detail": "\"Quick Spicy Chickpea Curry\""
+   }
+  ],
+  "medium_3": [
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 1,
+    "seconds": 5.42,
+    "detail": "grounded=0 in=902 out=480 think=null tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 2,
+    "seconds": 8.03,
+    "detail": "grounded=0 in=909 out=583 think=575 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 3,
+    "seconds": 8.04,
+    "detail": "grounded=0 in=909 out=697 think=473 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 1,
+    "seconds": 8.06,
+    "detail": "grounded=5 in=909 out=434 think=991 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 2,
+    "seconds": 8.7,
+    "detail": "grounded=0 in=902 out=620 think=654 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 4,
+    "seconds": 8.95,
+    "detail": "grounded=0 in=909 out=902 think=479 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 3,
+    "seconds": 9.97,
+    "detail": "grounded=0 in=902 out=620 think=1035 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 4,
+    "seconds": 10.28,
+    "detail": "grounded=6 in=902 out=743 think=1055 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/default",
+    "trial": 1,
+    "seconds": 40.82,
+    "detail": "grounded=6 in=902 out=990 think=6780 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/default",
+    "trial": 2,
+    "seconds": 42.4,
+    "detail": "grounded=6 in=902 out=985 think=6986 tool=null"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 1,
+    "seconds": 17.86,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 2,
+    "seconds": 25.38,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 3,
+    "seconds": 18.45,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "cache-hit",
+    "trial": 1,
+    "seconds": 0.0,
+    "detail": "6 places"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 1,
+    "seconds": 5.91,
+    "detail": "\"Spicy Indo-Chinese Penne Pasta\" 12 ingr 9 steps"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 2,
+    "seconds": 7.25,
+    "detail": "\"Spicy Soy Garlic Penne Pasta\" 10 ingr 6 steps"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 3,
+    "seconds": 7.92,
+    "detail": "\"Spicy Indo-Chinese Chilli Penne Pasta\" 10 ingr 10 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 1,
+    "seconds": 8.7,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 10 ingr 11 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 2,
+    "seconds": 7.13,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 10 ingr 11 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 3,
+    "seconds": 8.82,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 11 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 1,
+    "seconds": 9.46,
+    "detail": "\"Spicy Indo-Chinese Penne Pasta\" 12 ingr 7 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 2,
+    "seconds": 6.14,
+    "detail": "\"Spicy Indo-Chinese Chilli Pasta\" 11 ingr 8 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 3,
+    "seconds": 6.14,
+    "detail": "\"Spicy Indo-Chinese Penne Pasta\" 13 ingr 8 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 1,
+    "seconds": 6.83,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 8 ingr 8 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 2,
+    "seconds": 8.03,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 10 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 3,
+    "seconds": 9.97,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 10 steps"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 1,
+    "seconds": 2.19,
+    "detail": "Spicy Bean and Avocado Quesadillas 15m; Chilli Garlic Noodles with Tofu 15m; Spicy Chickpea and Spinach Curry 20m"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 2,
+    "seconds": 2.04,
+    "detail": "Spicy Bean and Avocado Quesadillas 15m; Spicy Tofu and Noodle Stir-Fry 20m; Spicy Chickpea and Spinach Curry 20m"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 3,
+    "seconds": 1.99,
+    "detail": "Spicy Bean and Avocado Quesadillas 15m; Chilli Garlic Noodles 12m; Spiced Paneer and Pepper Wrap 18m"
+   },
+   {
+    "task": "idea-tap",
+    "config": "prefetched-after-5s",
+    "trial": 1,
+    "seconds": 0.0,
+    "detail": "\"Spicy Bean and Avocado Quesadillas\""
+   }
+  ],
+  "models_x": [
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash-lite/default",
+    "trial": 2,
+    "seconds": 2.56,
+    "detail": "grounded=0 in=163 out=231 think=null"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash-lite/default",
+    "trial": 1,
+    "seconds": 2.56,
+    "detail": "grounded=0 in=163 out=236 think=null"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash/low",
+    "trial": 2,
+    "seconds": 6.04,
+    "detail": "grounded=5 in=163 out=330 think=null"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash/low",
+    "trial": 1,
+    "seconds": 6.71,
+    "detail": "grounded=0 in=163 out=309 think=null"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash/low",
+    "trial": 3,
+    "seconds": 7.67,
+    "detail": "grounded=0 in=163 out=305 think=null"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash/default",
+    "trial": 2,
+    "seconds": 17.63,
+    "detail": "grounded=0 in=526 out=404 think=2743"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-4-hydrogen/medium",
+    "trial": 1,
+    "seconds": 19.57,
+    "detail": "grounded=6 in=821 out=587 think=3022"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-4-hydrogen/medium",
+    "trial": 3,
+    "seconds": 22.12,
+    "detail": "grounded=6 in=821 out=606 think=3893"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-4-hydrogen/medium",
+    "trial": 2,
+    "seconds": 25.32,
+    "detail": "grounded=6 in=821 out=628 think=4154"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash/default",
+    "trial": 1,
+    "seconds": 28.59,
+    "detail": "grounded=6 in=2136 out=456 think=4575"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash/default",
+    "trial": 3,
+    "seconds": 33.69,
+    "detail": "grounded=0 in=2568 out=408 think=5971"
+   }
+  ]
+ },
+ "series": {
+  "places-pass|B-search-first/low|lowfirst": [
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 2,
+    "seconds": 5.4,
+    "detail": "grounded=0 in=909 out=481 think=387 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 4,
+    "seconds": 5.61,
+    "detail": "grounded=0 in=909 out=569 think=383 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 3,
+    "seconds": 6.77,
+    "detail": "grounded=8 in=909 out=694 think=428 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 1,
+    "seconds": 8.73,
+    "detail": "grounded=0 in=909 out=752 think=890 tool=null"
+   }
+  ],
+  "places-pass|A-current/low|lowfirst": [
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 3,
+    "seconds": 5.99,
+    "detail": "grounded=0 in=902 out=463 think=510 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 1,
+    "seconds": 6.64,
+    "detail": "grounded=0 in=902 out=477 think=704 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 4,
+    "seconds": 7.76,
+    "detail": "grounded=0 in=902 out=731 think=647 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 2,
+    "seconds": 7.96,
+    "detail": "grounded=0 in=902 out=610 think=795 tool=null"
+   }
+  ],
+  "places-pass|A-current/default|lowfirst": [
+   {
+    "task": "places-pass",
+    "config": "A-current/default",
+    "trial": 2,
+    "seconds": 36.28,
+    "detail": "grounded=6 in=902 out=1061 think=6334 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/default",
+    "trial": 1,
+    "seconds": 38.48,
+    "detail": "grounded=6 in=902 out=926 think=7219 tool=null"
+   }
+  ],
+  "shops-e2e|app-defaults|lowfirst": [
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 1,
+    "seconds": 47.9,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 2,
+    "seconds": 49.81,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 3,
+    "seconds": 48.92,
+    "detail": "6 places, 6 linked"
+   }
+  ],
+  "shops-e2e|cache-hit|lowfirst": [
+   {
+    "task": "shops-e2e",
+    "config": "cache-hit",
+    "trial": 1,
+    "seconds": 0.0,
+    "detail": "6 places"
+   }
+  ],
+  "video|default|lowfirst": [
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 1,
+    "seconds": 6.03,
+    "detail": "\"Spicy Indo-Chinese Chilli Pasta\" 12 ingr 8 steps"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 2,
+    "seconds": 9.46,
+    "detail": "\"Spicy Soy Vegetable Penne\" 10 ingr 8 steps"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 3,
+    "seconds": 8.77,
+    "detail": "\"Spicy Soy Garlic Penne Pasta\" 11 ingr 7 steps"
+   }
+  ],
+  "idea|default|lowfirst": [
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 1,
+    "seconds": 13.18,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 9 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 2,
+    "seconds": 6.92,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 7 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 3,
+    "seconds": 6.42,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 10 ingr 11 steps"
+   }
+  ],
+  "video|low|lowfirst": [
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 1,
+    "seconds": 7.58,
+    "detail": "\"Spicy Indo-Chinese Penne Pasta\" 10 ingr 9 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 2,
+    "seconds": 7.33,
+    "detail": "\"Spicy Indo-Chinese Veg Penne\" 11 ingr 7 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 3,
+    "seconds": 7.74,
+    "detail": "\"Indo-Chinese Chilli Garlic Pasta\" 10 ingr 7 steps"
+   }
+  ],
+  "idea|low|lowfirst": [
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 1,
+    "seconds": 6.15,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 9 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 2,
+    "seconds": 7.84,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 10 ingr 10 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 3,
+    "seconds": 17.41,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 9 steps"
+   }
+  ],
+  "mood|app-defaults|lowfirst": [
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 1,
+    "seconds": 2.28,
+    "detail": "Quick Veggie Dan Dan Noodles 15m; Fiery Black Bean Tacos 12m; Spicy Chickpea and Spinach Curry 18m"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 2,
+    "seconds": 1.91,
+    "detail": "Spicy Bean and Sweetcorn Quesadillas 15m; Speedy Chilli Garlic Noodles 12m; Spicy Tofu and Spinach Fried Rice 20m"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 3,
+    "seconds": 1.85,
+    "detail": "Spicy Bean and Avocado Tacos 15m; Chilli Garlic Noodles 12m; Spicy Chickpea Curry 20m"
+   }
+  ],
+  "idea-tap|prefetched-after-5s|lowfirst": [
+   {
+    "task": "idea-tap",
+    "config": "prefetched-after-5s",
+    "trial": 1,
+    "seconds": 1.67,
+    "detail": "\"Spicy Bean and Avocado Tacos\""
+   }
+  ],
+  "places-pass|B-search-first/low|medium": [
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 1,
+    "seconds": 6.24,
+    "detail": "grounded=3 in=909 out=406 think=634 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 4,
+    "seconds": 6.42,
+    "detail": "grounded=0 in=909 out=377 think=581 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 2,
+    "seconds": 8.61,
+    "detail": "grounded=0 in=909 out=650 think=531 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 3,
+    "seconds": 10.91,
+    "detail": "grounded=0 in=909 out=864 think=845 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 2,
+    "seconds": 8.03,
+    "detail": "grounded=0 in=909 out=583 think=575 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 3,
+    "seconds": 8.04,
+    "detail": "grounded=0 in=909 out=697 think=473 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 1,
+    "seconds": 8.06,
+    "detail": "grounded=5 in=909 out=434 think=991 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "B-search-first/low",
+    "trial": 4,
+    "seconds": 8.95,
+    "detail": "grounded=0 in=909 out=902 think=479 tool=null"
+   }
+  ],
+  "places-pass|A-current/low|medium": [
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 4,
+    "seconds": 8.38,
+    "detail": "grounded=0 in=902 out=535 think=538 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 1,
+    "seconds": 9.1,
+    "detail": "grounded=0 in=902 out=863 think=915 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 3,
+    "seconds": 9.09,
+    "detail": "grounded=0 in=902 out=638 think=794 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 2,
+    "seconds": 9.85,
+    "detail": "grounded=0 in=902 out=989 think=752 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 1,
+    "seconds": 5.42,
+    "detail": "grounded=0 in=902 out=480 think=null tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 2,
+    "seconds": 8.7,
+    "detail": "grounded=0 in=902 out=620 think=654 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 3,
+    "seconds": 9.97,
+    "detail": "grounded=0 in=902 out=620 think=1035 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/low",
+    "trial": 4,
+    "seconds": 10.28,
+    "detail": "grounded=6 in=902 out=743 think=1055 tool=null"
+   }
+  ],
+  "places-pass|A-current/default|medium": [
+   {
+    "task": "places-pass",
+    "config": "A-current/default",
+    "trial": 1,
+    "seconds": 37.22,
+    "detail": "grounded=6 in=902 out=976 think=6285 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/default",
+    "trial": 2,
+    "seconds": 41.87,
+    "detail": "grounded=6 in=902 out=994 think=7465 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/default",
+    "trial": 1,
+    "seconds": 40.82,
+    "detail": "grounded=6 in=902 out=990 think=6780 tool=null"
+   },
+   {
+    "task": "places-pass",
+    "config": "A-current/default",
+    "trial": 2,
+    "seconds": 42.4,
+    "detail": "grounded=6 in=902 out=985 think=6986 tool=null"
+   }
+  ],
+  "shops-e2e|app-defaults|medium": [
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 1,
+    "seconds": 19.09,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 2,
+    "seconds": 17.48,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 3,
+    "seconds": 30.12,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 1,
+    "seconds": 17.86,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 2,
+    "seconds": 25.38,
+    "detail": "6 places, 6 linked"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "app-defaults",
+    "trial": 3,
+    "seconds": 18.45,
+    "detail": "6 places, 6 linked"
+   }
+  ],
+  "shops-e2e|cache-hit|medium": [
+   {
+    "task": "shops-e2e",
+    "config": "cache-hit",
+    "trial": 1,
+    "seconds": 0.0,
+    "detail": "6 places"
+   },
+   {
+    "task": "shops-e2e",
+    "config": "cache-hit",
+    "trial": 1,
+    "seconds": 0.0,
+    "detail": "6 places"
+   }
+  ],
+  "video|default|medium": [
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 1,
+    "seconds": 10.51,
+    "detail": "\"Spicy Soy Garlic Penne\" 11 ingr 10 steps"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 2,
+    "seconds": 9.1,
+    "detail": "\"Chilli Garlic Soy Pasta\" 11 ingr 10 steps"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 3,
+    "seconds": 6.55,
+    "detail": "\"Spicy Indo-Chinese Veg Penne Pasta\" 11 ingr 8 steps"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 1,
+    "seconds": 5.91,
+    "detail": "\"Spicy Indo-Chinese Penne Pasta\" 12 ingr 9 steps"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 2,
+    "seconds": 7.25,
+    "detail": "\"Spicy Soy Garlic Penne Pasta\" 10 ingr 6 steps"
+   },
+   {
+    "task": "video",
+    "config": "default",
+    "trial": 3,
+    "seconds": 7.92,
+    "detail": "\"Spicy Indo-Chinese Chilli Penne Pasta\" 10 ingr 10 steps"
+   }
+  ],
+  "idea|default|medium": [
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 1,
+    "seconds": 10.07,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 11 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 2,
+    "seconds": 4.96,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 10 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 3,
+    "seconds": 8.32,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 8 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 1,
+    "seconds": 8.7,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 10 ingr 11 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 2,
+    "seconds": 7.13,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 10 ingr 11 steps"
+   },
+   {
+    "task": "idea",
+    "config": "default",
+    "trial": 3,
+    "seconds": 8.82,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 11 steps"
+   }
+  ],
+  "video|low|medium": [
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 1,
+    "seconds": 6.37,
+    "detail": "\"Spicy Indo-Chinese Penne Pasta\" 12 ingr 8 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 2,
+    "seconds": 7.15,
+    "detail": "\"Spicy Indo-Chinese Chilli Penne Pasta\" 10 ingr 9 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 3,
+    "seconds": 8.44,
+    "detail": "\"Indo-Chinese Masala Penne Pasta\" 12 ingr 8 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 1,
+    "seconds": 9.46,
+    "detail": "\"Spicy Indo-Chinese Penne Pasta\" 12 ingr 7 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 2,
+    "seconds": 6.14,
+    "detail": "\"Spicy Indo-Chinese Chilli Pasta\" 11 ingr 8 steps"
+   },
+   {
+    "task": "video",
+    "config": "low",
+    "trial": 3,
+    "seconds": 6.14,
+    "detail": "\"Spicy Indo-Chinese Penne Pasta\" 13 ingr 8 steps"
+   }
+  ],
+  "idea|low|medium": [
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 1,
+    "seconds": 10.62,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 10 ingr 9 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 2,
+    "seconds": 6.07,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 10 ingr 11 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 3,
+    "seconds": 15.13,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 8 ingr 9 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 1,
+    "seconds": 6.83,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 8 ingr 8 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 2,
+    "seconds": 8.03,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 10 steps"
+   },
+   {
+    "task": "idea",
+    "config": "low",
+    "trial": 3,
+    "seconds": 9.97,
+    "detail": "\"Creamy Tomato and Spinach Penne\" 9 ingr 10 steps"
+   }
+  ],
+  "mood|app-defaults|medium": [
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 1,
+    "seconds": 2.25,
+    "detail": "Spicy Bean and Avocado Quesadillas 15m; Quick Spicy Tofu Stir-Fry 20m; Spicy Chickpea and Spinach Curry 15m"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 2,
+    "seconds": 2.14,
+    "detail": "Quick Spicy Tofu Noodles 15m; Spicy Bean and Cheese Quesadilla 12m; Spicy Coconut Chickpea Curry 18m"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 3,
+    "seconds": 2.15,
+    "detail": "Quick Spicy Chickpea Curry 15m; Spicy Tofu Noodles 20m; Spicy Black Bean Quesadillas 15m"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 1,
+    "seconds": 2.19,
+    "detail": "Spicy Bean and Avocado Quesadillas 15m; Chilli Garlic Noodles with Tofu 15m; Spicy Chickpea and Spinach Curry 20m"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 2,
+    "seconds": 2.04,
+    "detail": "Spicy Bean and Avocado Quesadillas 15m; Spicy Tofu and Noodle Stir-Fry 20m; Spicy Chickpea and Spinach Curry 20m"
+   },
+   {
+    "task": "mood",
+    "config": "app-defaults",
+    "trial": 3,
+    "seconds": 1.99,
+    "detail": "Spicy Bean and Avocado Quesadillas 15m; Chilli Garlic Noodles 12m; Spiced Paneer and Pepper Wrap 18m"
+   }
+  ],
+  "idea-tap|prefetched-after-5s|medium": [
+   {
+    "task": "idea-tap",
+    "config": "prefetched-after-5s",
+    "trial": 1,
+    "seconds": 0.5,
+    "detail": "\"Quick Spicy Chickpea Curry\""
+   },
+   {
+    "task": "idea-tap",
+    "config": "prefetched-after-5s",
+    "trial": 1,
+    "seconds": 0.0,
+    "detail": "\"Spicy Bean and Avocado Quesadillas\""
+   }
+  ],
+  "places-model|gemini-3.5-flash-lite/default|models": [
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash-lite/default",
+    "trial": 2,
+    "seconds": 2.56,
+    "detail": "grounded=0 in=163 out=231 think=null"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash-lite/default",
+    "trial": 1,
+    "seconds": 2.56,
+    "detail": "grounded=0 in=163 out=236 think=null"
+   }
+  ],
+  "places-model|gemini-3.5-flash/low|models": [
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash/low",
+    "trial": 2,
+    "seconds": 6.04,
+    "detail": "grounded=5 in=163 out=330 think=null"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash/low",
+    "trial": 1,
+    "seconds": 6.71,
+    "detail": "grounded=0 in=163 out=309 think=null"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash/low",
+    "trial": 3,
+    "seconds": 7.67,
+    "detail": "grounded=0 in=163 out=305 think=null"
+   }
+  ],
+  "places-model|gemini-3.5-flash/default|models": [
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash/default",
+    "trial": 2,
+    "seconds": 17.63,
+    "detail": "grounded=0 in=526 out=404 think=2743"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash/default",
+    "trial": 1,
+    "seconds": 28.59,
+    "detail": "grounded=6 in=2136 out=456 think=4575"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-3.5-flash/default",
+    "trial": 3,
+    "seconds": 33.69,
+    "detail": "grounded=0 in=2568 out=408 think=5971"
+   }
+  ],
+  "places-model|gemini-4-hydrogen/medium|models": [
+   {
+    "task": "places-model",
+    "config": "gemini-4-hydrogen/medium",
+    "trial": 1,
+    "seconds": 19.57,
+    "detail": "grounded=6 in=821 out=587 think=3022"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-4-hydrogen/medium",
+    "trial": 3,
+    "seconds": 22.12,
+    "detail": "grounded=6 in=821 out=606 think=3893"
+   },
+   {
+    "task": "places-model",
+    "config": "gemini-4-hydrogen/medium",
+    "trial": 2,
+    "seconds": 25.32,
+    "detail": "grounded=6 in=821 out=628 think=4154"
+   }
+  ]
+ },
+ "summary": {
+  "places-pass|B-search-first/low|lowfirst": {
+   "n": 4,
+   "median": 6.1899999999999995,
+   "min": 5.4,
+   "max": 8.73,
+   "values": [
+    5.4,
+    5.61,
+    6.77,
+    8.73
+   ],
+   "grounded": 1
+  },
+  "places-pass|A-current/low|lowfirst": {
+   "n": 4,
+   "median": 7.199999999999999,
+   "min": 5.99,
+   "max": 7.96,
+   "values": [
+    5.99,
+    6.64,
+    7.76,
+    7.96
+   ],
+   "grounded": 0
+  },
+  "places-pass|A-current/default|lowfirst": {
+   "n": 2,
+   "median": 37.379999999999995,
+   "min": 36.28,
+   "max": 38.48,
+   "values": [
+    36.28,
+    38.48
+   ],
+   "grounded": 2
+  },
+  "shops-e2e|app-defaults|lowfirst": {
+   "n": 3,
+   "median": 48.92,
+   "min": 47.9,
+   "max": 49.81,
+   "values": [
+    47.9,
+    49.81,
+    48.92
+   ],
+   "grounded": null
+  },
+  "shops-e2e|cache-hit|lowfirst": {
+   "n": 1,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "values": [
+    0.0
+   ],
+   "grounded": null
+  },
+  "video|default|lowfirst": {
+   "n": 3,
+   "median": 8.77,
+   "min": 6.03,
+   "max": 9.46,
+   "values": [
+    6.03,
+    9.46,
+    8.77
+   ],
+   "grounded": null
+  },
+  "idea|default|lowfirst": {
+   "n": 3,
+   "median": 6.92,
+   "min": 6.42,
+   "max": 13.18,
+   "values": [
+    13.18,
+    6.92,
+    6.42
+   ],
+   "grounded": null
+  },
+  "video|low|lowfirst": {
+   "n": 3,
+   "median": 7.58,
+   "min": 7.33,
+   "max": 7.74,
+   "values": [
+    7.58,
+    7.33,
+    7.74
+   ],
+   "grounded": null
+  },
+  "idea|low|lowfirst": {
+   "n": 3,
+   "median": 7.84,
+   "min": 6.15,
+   "max": 17.41,
+   "values": [
+    6.15,
+    7.84,
+    17.41
+   ],
+   "grounded": null
+  },
+  "mood|app-defaults|lowfirst": {
+   "n": 3,
+   "median": 1.91,
+   "min": 1.85,
+   "max": 2.28,
+   "values": [
+    2.28,
+    1.91,
+    1.85
+   ],
+   "grounded": null
+  },
+  "idea-tap|prefetched-after-5s|lowfirst": {
+   "n": 1,
+   "median": 1.67,
+   "min": 1.67,
+   "max": 1.67,
+   "values": [
+    1.67
+   ],
+   "grounded": null
+  },
+  "places-pass|B-search-first/low|medium": {
+   "n": 8,
+   "median": 8.05,
+   "min": 6.24,
+   "max": 10.91,
+   "values": [
+    6.24,
+    6.42,
+    8.61,
+    10.91,
+    8.03,
+    8.04,
+    8.06,
+    8.95
+   ],
+   "grounded": 2
+  },
+  "places-pass|A-current/low|medium": {
+   "n": 8,
+   "median": 9.094999999999999,
+   "min": 5.42,
+   "max": 10.28,
+   "values": [
+    8.38,
+    9.1,
+    9.09,
+    9.85,
+    5.42,
+    8.7,
+    9.97,
+    10.28
+   ],
+   "grounded": 1
+  },
+  "places-pass|A-current/default|medium": {
+   "n": 4,
+   "median": 41.345,
+   "min": 37.22,
+   "max": 42.4,
+   "values": [
+    37.22,
+    41.87,
+    40.82,
+    42.4
+   ],
+   "grounded": 4
+  },
+  "shops-e2e|app-defaults|medium": {
+   "n": 6,
+   "median": 18.77,
+   "min": 17.48,
+   "max": 30.12,
+   "values": [
+    19.09,
+    17.48,
+    30.12,
+    17.86,
+    25.38,
+    18.45
+   ],
+   "grounded": null
+  },
+  "shops-e2e|cache-hit|medium": {
+   "n": 2,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "values": [
+    0.0,
+    0.0
+   ],
+   "grounded": null
+  },
+  "video|default|medium": {
+   "n": 6,
+   "median": 7.585,
+   "min": 5.91,
+   "max": 10.51,
+   "values": [
+    10.51,
+    9.1,
+    6.55,
+    5.91,
+    7.25,
+    7.92
+   ],
+   "grounded": null
+  },
+  "idea|default|medium": {
+   "n": 6,
+   "median": 8.51,
+   "min": 4.96,
+   "max": 10.07,
+   "values": [
+    10.07,
+    4.96,
+    8.32,
+    8.7,
+    7.13,
+    8.82
+   ],
+   "grounded": null
+  },
+  "video|low|medium": {
+   "n": 6,
+   "median": 6.76,
+   "min": 6.14,
+   "max": 9.46,
+   "values": [
+    6.37,
+    7.15,
+    8.44,
+    9.46,
+    6.14,
+    6.14
+   ],
+   "grounded": null
+  },
+  "idea|low|medium": {
+   "n": 6,
+   "median": 9.0,
+   "min": 6.07,
+   "max": 15.13,
+   "values": [
+    10.62,
+    6.07,
+    15.13,
+    6.83,
+    8.03,
+    9.97
+   ],
+   "grounded": null
+  },
+  "mood|app-defaults|medium": {
+   "n": 6,
+   "median": 2.145,
+   "min": 1.99,
+   "max": 2.25,
+   "values": [
+    2.25,
+    2.14,
+    2.15,
+    2.19,
+    2.04,
+    1.99
+   ],
+   "grounded": null
+  },
+  "idea-tap|prefetched-after-5s|medium": {
+   "n": 2,
+   "median": 0.25,
+   "min": 0.0,
+   "max": 0.5,
+   "values": [
+    0.5,
+    0.0
+   ],
+   "grounded": null
+  },
+  "places-model|gemini-3.5-flash-lite/default|models": {
+   "n": 2,
+   "median": 2.56,
+   "min": 2.56,
+   "max": 2.56,
+   "values": [
+    2.56,
+    2.56
+   ],
+   "grounded": 0
+  },
+  "places-model|gemini-3.5-flash/low|models": {
+   "n": 3,
+   "median": 6.71,
+   "min": 6.04,
+   "max": 7.67,
+   "values": [
+    6.04,
+    6.71,
+    7.67
+   ],
+   "grounded": 1
+  },
+  "places-model|gemini-3.5-flash/default|models": {
+   "n": 3,
+   "median": 28.59,
+   "min": 17.63,
+   "max": 33.69,
+   "values": [
+    17.63,
+    28.59,
+    33.69
+   ],
+   "grounded": 1
+  },
+  "places-model|gemini-4-hydrogen/medium|models": {
+   "n": 3,
+   "median": 22.12,
+   "min": 19.57,
+   "max": 25.32,
+   "values": [
+    19.57,
+    22.12,
+    25.32
+   ],
+   "grounded": 3
+  }
+ }
+}
