@@ -122,7 +122,7 @@ module.exports = function back(ctx) {
 
   h2('10.4. Appendix D: Analysis and Design Models');
   p('Figure {F:data} shows the Firestore data model and Table {T:paths} the access rule for each path. The use case diagram is in Section 2.1.3, the architecture in Section 2.4, and the class and sequence diagrams in Section 2.5.1.');
-  B.push({ t: 'fig', landscape: true, key: 'data', file: 'fig_datamodel', caption: 'Firestore data model (one document tree per user)' });
+  B.push({ t: 'fig', key: 'data', file: 'fig_datamodel', caption: 'Firestore data model (one document tree per user)' });
   B.push({ t: 'table', key: 'paths', caption: 'Firestore paths and security rules', cols: [2.8, 4.0, 3.2],
     head: ['Path', 'Contents', 'Rule'],
     rows: [
@@ -201,14 +201,6 @@ module.exports = function back(ctx) {
       [{ v: '**Authorship**' }, 'The group has rewritten the report text in its own words. [[Confirm only when true.]]'],
       [{ v: '**Record**' }, 'The full chat record is kept and can be provided on request (UEL GenAI rule 6).'],
     ] });
-
-  h2('10.9. Appendix I: Meeting Minutes');
-  p('Attach the dated and signed minutes of every group meeting, using this template.');
-  B.push({ t: 'table', key: 'minutes', caption: 'Meeting minutes template', cols: [2.6, 7.4],
-    rows: [
-      'Meeting number', 'Date and time', 'Place or link', 'Attendees', 'Apologies', 'Agenda', 'Decisions',
-      'Actions (owner, due date)', 'Next meeting', 'Signatures of all members',
-    ].map((f) => [{ v: '**' + f + '**' }, '']) });
 
   return B;
 };

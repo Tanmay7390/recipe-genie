@@ -22,7 +22,7 @@ function cover(ctx) {
     c('**Recipe Genie**', { size: 52, color: L.C.accent, after: 120 }),
     c('Re-engineering an open-source Flutter AI recipe generator into a safe, grounded cooking companion',
       { size: 28, color: L.C.ink, after: 600 }),
-    c('**Group:** 1.G.B     **Seminar group:** [[number]]', { size: 24, after: 200 }),
+    c('**Group:** 1.G.B     **Seminar group:** 4', { size: 24, after: 200 }),
     c('**Students Name & ID:**', { size: 24 }),
     c('Tanmay Krishnarao BURADKAR – u2998455 (Group Leader)', { size: 23 }),
     c('Prabin CHAUDHARY – u2985321', { size: 23 }),
@@ -125,7 +125,7 @@ module.exports = function front(ctx) {
   h3('2.1.3. Enhanced functions and use cases');
   p("Recipe Genie keeps the baseline’s idea, Gemini and Firestore in Flutter, and rebuilds every layer around six functions: an account with a consented diet profile (F1), recipes from video links (F2), from photos or moods (F3), an allergy guard (F4), guided cooking (F5) and nearby shops and restaurants (F6). Figure {F:context} shows the system context and Figure {F:usecase} the use cases (OMG, 2017). Every recipe use case ~includes~ the allergy check, so BR1 is designed in.");
   B.push({ t: 'fig', key: 'context', file: 'fig_context', inches: 5.4, caption: 'System context of Recipe Genie' });
-  B.push({ t: 'fig', landscape: true, key: 'usecase', file: 'fig_usecase', caption: 'UML use case diagram: the user as primary actor, external services as secondary actors' });
+  B.push({ t: 'fig', key: 'usecase', file: 'fig_usecase', caption: 'UML use case diagram: the user as primary actor, external services as secondary actors' });
 
   h2('2.2. User and Stakeholders');
   p("Users are the SRS v1 personas: scrollers who save reels, busy professionals, beginner cooks and careful eaters. People with severe allergies are the stakeholders most exposed to harm, which is why reliability is rated high in the estimates and the allergy check is deterministic (Table {T:stake}).");
@@ -147,7 +147,7 @@ module.exports = function front(ctx) {
   h2('2.4. Software Architecture and Methodology');
   p("Following Chikofsky and Cross (1990), we reverse-engineered the baseline’s design and forward-engineered a new one. Its AI calls, data access and parsing depended on the retired models, the shared collection or fragile string handling, so we replaced these modules rather than patching them; no baseline code is carried over.");
   p("Recipe Genie uses a layered architecture in which dependencies point inwards (Martin, 2017): screens and widgets, an `AppState` that the screens observe, services, and plain models (Figure {F:arch}). Each service hides its provider behind a small interface, so the AI or maps provider can change without touching screens (NF4). Table {T:adr} records the main decisions as lightweight architecture decision records (Nygard, 2011), including where we departed from SRS v1.");
-  B.push({ t: 'fig', landscape: true, key: 'arch', file: 'fig_architecture', caption: 'Layered architecture of Recipe Genie and the services it uses' });
+  B.push({ t: 'fig', key: 'arch', file: 'fig_architecture', caption: 'Layered architecture of Recipe Genie and the services it uses' });
   B.push({ t: 'table', key: 'adr', caption: 'Architecture decisions', cols: [0.7, 2.5, 2.4, 4.4],
     head: ['ID', 'Decision', 'Alternative considered', 'Reason and trade-off'],
     rows: [
@@ -164,9 +164,9 @@ module.exports = function front(ctx) {
   p("Five constraints shaped the design: no secret key in the app; health data written only after explicit consent and deleted when consent is withdrawn (ICO, 2024); no stored videos (NF5); metered AI and Maps calls, so repeated work is cached; and a fixed deadline.");
   h3('2.5.1. System Design');
   p("Figure {F:class} shows the main classes; `AllergyChecker` depends only on models, so it is tested without Firebase. Figures {F:seqvideo} and {F:seqnearby} show the two most complex interactions. For YouTube the app sends the video URL to Gemini and fetches metadata in parallel; for TikTok and Instagram it first gets the caption and thumbnail, then lets Gemini read the page and search the web. Nearby results are cached per area and ingredient list, and identical requests in flight share one call. Appendix D gives the data model.");
-  B.push({ t: 'fig', landscape: true, key: 'class', file: 'fig_class', caption: 'UML class diagram of the main models and services' });
-  B.push({ t: 'fig', landscape: true, key: 'seqvideo', file: 'fig_seq_video', caption: 'UML sequence diagram: recipe from a video link (F2) with the allergy check (F4)' });
-  B.push({ t: 'fig', landscape: true, key: 'seqnearby', file: 'fig_seq_nearby', inches: 5.6, caption: 'UML sequence diagram: nearby shops (F6) with cache, shared in-flight calls and the grounding retry' });
+  B.push({ t: 'fig', key: 'class', file: 'fig_class', caption: 'UML class diagram of the main models and services' });
+  B.push({ t: 'fig', key: 'seqvideo', file: 'fig_seq_video', caption: 'UML sequence diagram: recipe from a video link (F2) with the allergy check (F4)' });
+  B.push({ t: 'fig', key: 'seqnearby', file: 'fig_seq_nearby', caption: 'UML sequence diagram: nearby shops (F6) with cache, shared in-flight calls and the grounding retry' });
 
   h3('2.5.2. Implementation and System Development');
   p("Table {T:changes} lists the substantive, non-UI changes: new modules, an algorithm, integrations and performance mechanisms. Typed model classes replace the baseline’s string maps (~Replace Primitive with Object~ in Fowler, 2018), and model names and thinking levels moved into Remote Config, so tuning can ship without an app release. The metrics show refactoring still due: `NearbyScreen.build` (cyclomatic complexity 31) and `PlaceFinder._fetch` (28) need ~Extract Function~.");
