@@ -1,0 +1,54 @@
+# Continuous integration for Recipe Genie (CN7021 Task 7).
+# Runs on every push and pull request to main: install, format check,
+# static analysis and unit tests with coverage. The integration tests in
+# integration_test/ need a device and the project's App Check debug token,
+# so they are run locally before a release (see README).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  analyze-and-test:
+    name: Analyze and unit test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.47.9
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      # Advisory for now: the code base predates `dart format`, so this step
+      # reports differences without failing the build (Appendix E, to-do list).
+      - name: Check formatting (advisory)
+        run: dart format --output=none --set-exit-if-changed lib test integration_test
+        continue-on-error: true
+
+      - name: Static analysis
+        run: flutter analyze lib test integration_test
+
+      - name: Unit tests with coverage
+        run: flutter test --coverage test
+
+      - name: Upload coverage report
+        uses: actions/upload-artifact@v4
+        with:
+          name: lcov
+          path: coverage/lcov.info
