@@ -17,7 +17,7 @@ const PAGE_H = 16838;
 const MARGIN = 1440; // 1 inch
 const CONTENT_W = PAGE_W - 2 * MARGIN; // 9026
 const C = {
-  ink: '191919', muted: '595959', accent: '1F3864', head: 'DCE6F1', rule: 'A6A6A6',
+  ink: '000000', muted: '000000', accent: '000000', head: 'DCE6F1', rule: 'A6A6A6',
   met: 'E2EFDA', partly: 'FFF2CC', notmet: 'F8D7DA', open: 'EDEDED', ph: 'F7F7F7',
 };
 
@@ -187,6 +187,41 @@ function figure(b, figDir) {
   });
 }
 
+// A row of phone screenshots, each with a short label under it.
+function shotRow(b, figDir) {
+  const n = b.shots.length;
+  const total = b.width || CONTENT_W;
+  const w = widths(new Array(n).fill(1), total);
+  const none = allBorders({ style: BorderStyle.NONE, size: 0, color: 'FFFFFF' });
+  const imgW = Math.round((Math.min(...w) / 1440) * 96) - 10;
+  return new Table({
+    width: { size: total, type: WidthType.DXA },
+    columnWidths: w,
+    layout: TableLayoutType.FIXED,
+    alignment: AlignmentType.CENTER,
+    borders: { ...none, insideHorizontal: none.top, insideVertical: none.top },
+    rows: [new TableRow({
+      cantSplit: true,
+      children: b.shots.map(([file, label], i) => {
+        const { w: pw, h: ph, data } = pngSize(path.join(figDir, file + '.png'));
+        const width = Math.min(imgW, b.px || imgW);
+        return new TableCell({
+          width: { size: w[i], type: WidthType.DXA },
+          borders: none,
+          margins: { top: 0, bottom: 0, left: 60, right: 60 },
+          children: [
+            new Paragraph({ alignment: AlignmentType.CENTER, keepNext: true, spacing: { after: 40 },
+              children: [new ImageRun({ type: 'png', data, transformation: { width, height: Math.round((width * ph) / pw) },
+                altText: { title: file, description: plain(label), name: file } })] }),
+            new Paragraph({ alignment: AlignmentType.CENTER, keepNext: true, spacing: { after: 0, line: 240 },
+              children: runs(label, { size: 16, color: C.ink }) }),
+          ],
+        });
+      }),
+    })],
+  });
+}
+
 function placeholderCell(label, width, heightTw) {
   const dash = border(BorderStyle.DASHED, 8, '8C8C8C');
   return new TableCell({
@@ -197,9 +232,9 @@ function placeholderCell(label, width, heightTw) {
     margins: { top: 80, bottom: 80, left: 120, right: 120 },
     children: [
       new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 },
-        children: [new TextRun({ text: 'Image placeholder', bold: true, font: FONT, size: 18, color: '7F7F7F' })] }),
+        children: [new TextRun({ text: 'Image placeholder', bold: true, font: FONT, size: 18, color: C.ink })] }),
       new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 0, line: 252 },
-        children: runs(label, { size: 17, color: '7F7F7F', italics: true }) }),
+        children: runs(label, { size: 17, color: C.ink, italics: true }) }),
     ],
   });
 }
@@ -226,7 +261,7 @@ function resolve(blocks) {
   const fig = {}, tab = {};
   let nf = 0, nt = 0;
   for (const b of blocks) {
-    if ((b.t === 'fig' || b.t === 'ph') && b.key) {
+    if ((b.t === 'fig' || b.t === 'ph' || b.t === 'shots') && b.key) {
       if (fig[b.key]) throw new Error('duplicate figure key ' + b.key);
       fig[b.key] = ++nf;
     }
@@ -312,6 +347,12 @@ function render(blocks, ctx) {
         out.push(figure(b, ctx.figDir));
         out.push(caption('Figure ' + figN, b.caption));
         break;
+      case 'shots':
+        figN++;
+        out.push(new Paragraph({ keepNext: true, spacing: { before: 120, after: 0 }, children: [] }));
+        out.push(shotRow(b, ctx.figDir));
+        out.push(caption('Figure ' + figN, b.caption, { before: 80 }));
+        break;
       case 'ph':
         figN++;
         out.push(new Paragraph({ keepNext: true, spacing: { before: 120, after: 0 }, children: [] }));
@@ -344,9 +385,9 @@ function render(blocks, ctx) {
 function makeDocument(sections, meta) {
   const headerRun = (t) => new Paragraph({ alignment: AlignmentType.RIGHT, spacing: { after: 0 },
     border: { bottom: { style: BorderStyle.SINGLE, size: 4, color: 'D9D9D9', space: 4 } },
-    children: runs(t, { size: 16, color: '808080' }) });
+    children: runs(t, { size: 16, color: C.ink }) });
   const footer = new Footer({ children: [new Paragraph({ alignment: AlignmentType.CENTER, children: [
-    new TextRun({ font: FONT, size: 16, color: '808080', children: ['Page ', PageNumber.CURRENT, ' of ', PageNumber.TOTAL_PAGES] }),
+    new TextRun({ font: FONT, size: 16, color: C.ink, children: ['Page ', PageNumber.CURRENT, ' of ', PageNumber.TOTAL_PAGES] }),
   ] })] });
   const empty = () => [new Paragraph({ children: [] })];
   const hstyle = (size, color, before, after) => ({
@@ -363,7 +404,7 @@ function makeDocument(sections, meta) {
         document: { run: { font: FONT, size: 22, color: C.ink }, paragraph: { spacing: { line: 276 } } },
         heading1: hstyle(30, C.accent, 360, 140),
         heading2: hstyle(25, C.accent, 260, 100),
-        heading3: hstyle(22, '262626', 200, 80),
+        heading3: hstyle(22, C.ink, 200, 80),
       },
     },
     numbering: {

@@ -169,15 +169,15 @@ module.exports = function main(ctx) {
 
   // ── 7 ─────────────────────────────────────────────────────────────────
   h1('7. Software Testing and Test Plan');
-  p("Testing follows the test pyramid (Cohn, 2009): many fast unit tests of pure logic, fewer integration tests against the real Firebase project, and manual acceptance tests. SRS v1 planned to mock the AI and maps services; we test against the live services because the defects that mattered most (schema drift, grounding, security rules) only appear there. Unit tests run on every push as regression tests, and integration suites before each release (Table {T:trace}).");
+  p("Testing follows the test pyramid (Cohn, 2009): many fast unit tests of pure logic, fewer integration tests against the real Firebase project, an end-to-end system test of the full journey (`backend_smoke_test.dart`), and manual acceptance tests. SRS v1 planned to mock the AI and maps services; we test against the live services because the defects that mattered most (schema drift, grounding, security rules) only appear there. Unit tests run on every push as regression tests, and integration suites before each release (Table {T:trace}).");
   B.push({ t: 'table', key: 'trace', caption: 'Test traceability matrix', cols: [0.7, 2.0, 1.1, 1.6, 3.2, 1.4], status: [5],
     head: ['Suite', 'Requirement', 'Stories', 'Levels', 'Automated tests', 'Result'],
     rows: [
       ['T1', 'F1 Account and profile', 'US1', 'Unit, integration, acceptance', '`logic_test.dart` (Models); `security_rules_test.dart`', 'Pass'],
-      ['T2', 'F2 Video to recipe', 'US2', 'Unit, integration', '`logic_test.dart` (LinkParser); `perf_eval_test.dart`; `genie_debug_test.dart`; `backend_smoke_test.dart`', 'Pass; 30-reel accuracy test open'],
+      ['T2', 'F2 Video to recipe', 'US2', 'Unit, integration, system', '`logic_test.dart` (LinkParser); `perf_eval_test.dart`; `genie_debug_test.dart`; `backend_smoke_test.dart`', 'Pass; 30-reel accuracy test open'],
       ['T3', 'F3 Photo or mood', 'US3, US4', 'Unit, integration', '`logic_test.dart` (BR4); `perf_eval_test.dart`; `ai_benchmark_test.dart`', 'Pass; photo manual'],
       ['T4', 'F4 Allergy guard', 'US1, US5', 'Unit', '`logic_test.dart` (AllergenLexicon, AllergyChecker)', 'Pass'],
-      ['T5', 'F5 Cooking journey', 'US6, US8', 'Unit, integration', '`logic_test.dart` (Voice commands); `backend_smoke_test.dart`', 'Pass; timers manual'],
+      ['T5', 'F5 Cooking journey', 'US6, US8', 'Unit, integration, system', '`logic_test.dart` (Voice commands); `backend_smoke_test.dart`', 'Pass; timers manual'],
       ['T6', 'F6 Nearby', 'US7', 'Integration', '`perf_eval_test.dart`; `places_model_eval_test.dart`; `ai_benchmark_test.dart`', 'Pass'],
       ['NF1', 'Performance', '–', 'Integration (timing)', '`perf_eval_test.dart`', 'Partly met'],
       ['NF3', 'Security and privacy', 'US1', 'Integration', '`security_rules_test.dart`', 'Pass'],

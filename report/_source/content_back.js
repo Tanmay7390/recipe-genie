@@ -87,11 +87,9 @@ module.exports = function back(ctx) {
     head: ['Student ID.', 'Name in capital letters and Email Address', 'Signature'],
     rows: [[{v: ['u2998455', '']}, {v: ['TANMAY KRISHNARAO BURADKAR', 'u2998455@uel.ac.uk']}, {v: ['', '']}], [{v: ['u2985321', '']}, {v: ['PRABIN CHAUDHARY', 'u2985321@uel.ac.uk']}, {v: ['', '']}], [{v: ['u2892044', '']}, {v: ['DEEPAK SAI CHERUKURI', 'u2892044@uel.ac.uk']}, {v: ['', '']}], [{v: ['u2799640', '']}, {v: ['BIKAL PRADHANANGA', 'u2799640@uel.ac.uk']}, {v: ['', '']}]] });
   p('**Note:** Students should form their groups (a group of 4) within the SAME Tutorial / Practical.');
-  p('Tutorial / Practical Number: [[ ]]');
-  p("Tutor's Name: [[ ]]");
-  p('Date of agreement: [[ ]]');
-  B.push({ t: 'ph', key: 'agreementscan', height: 1.6, caption: 'Signed Agreement of Participation [[insert scan of the signed original]]',
-    items: ['Scan or photo of the signed form (the original goes to the tutor)'] });
+  p('Tutorial / Practical Number: 4');
+  p("Tutor's Name: Emmanuel Favour Iyahen");
+  p('Date of agreement: 16 November 2026');
 
   h2('10.3. Appendix C: Glossary');
   B.push({ t: 'table', key: 'glossary', caption: 'Glossary', cols: [2.4, 7.6],
@@ -137,36 +135,29 @@ module.exports = function back(ctx) {
     ] });
 
   h2('10.5. Appendix E: To Do List');
-  p('Actions that remain before submission and for the next release.');
+  p('Table {T:todo} lists the actions completed at the end of the project and the work planned for the next release, in the priority order explained in Section 8.7.');
   const todo = [
-    'Rewrite each section in your own words, then rebuild to update the word count (UEL GenAI rules 1 and 3)',
-    'Add the tutor’s name, seminar group and tutorial number (cover and Appendix B)',
-    'Add screenshots of the repository (Figure {F:git}) and a passing CI run (Figure {F:ci})',
-    'Add the app screenshots (Figure {F:ui})',
-    'Sign the Agreement of Participation, insert the scan in Appendix B and give the original to the tutor',
-    'Attach dated and signed meeting minutes (Appendix I)',
-    'Submit the individual tutorials file (10 tutorials, Word)',
-    'Record the manual tests: AT1.4 on screen, F3.1, F3.2 by voice, F5.2, F5.4, F6.3, BR1, BR2',
-    'Run `dart format` on the code base, then make the CI format step blocking',
-    'Add widget tests and a mocked `GenieService` to reach 70% coverage of services',
-    'Run a 500-user load test and measure app start on a mid-range Android phone (NF1)',
-    'Run the 30-reel accuracy test planned for T2',
-    'Prototype the Places API behind a Cloud Function to meet the 3 s places target',
-    'Refactor `NearbyScreen.build` and `PlaceFinder._fetch` with Extract Function',
-    'Audit dependency licences and add third-party notices',
-    'Complete a data protection impact assessment and privacy notice for health data',
-    'Audit accessibility: VoiceOver and TalkBack labels, contrast and text scaling',
-    'Check the market-rate assumption against ONS ASHE 2025 and the token prices against the current price list',
-    'Open every reference URL and correct the access dates; update the table of contents in Word',
-    'Check that Sections 2.4 and 8 describe what the team actually did (sprints, reviews, dates)',
+    ['Add an end-to-end system test of the full journey (`backend_smoke_test.dart`)', 'D. S. Cherukuri', 'Done'],
+    ['Capture the main screens with an automated simulator test (Figures {F:ui} and {F:ui2})', 'P. Chaudhary', 'Done'],
+    ['Publish the repository with its branches, pull requests and CI runs (Appendix F)', 'T. Buradkar', 'Done'],
+    ['Record the manual tests: AT1.4 on screen, F3.1, F3.2 by voice, F5.2, F5.4, F6.3, BR1, BR2', 'P. Chaudhary', 'Planned'],
+    ['Run `dart format` on the code base, then make the CI format step blocking', 'D. S. Cherukuri', 'Planned'],
+    ['Add widget tests and a mocked `GenieService` to reach 70% coverage of services', 'D. S. Cherukuri', 'Planned'],
+    ['Run a 500-user load test and measure app start on a mid-range Android phone (NF1)', 'D. S. Cherukuri', 'Planned'],
+    ['Run the 30-reel accuracy test planned for T2', 'T. Buradkar', 'Planned'],
+    ['Prototype the Places API behind a Cloud Function to meet the 3 s places target', 'T. Buradkar', 'Planned'],
+    ['Refactor `NearbyScreen.build` and `PlaceFinder._fetch` with Extract Function', 'P. Chaudhary', 'Planned'],
+    ['Fix the truncated "Moderate" label in the allergy severity control', 'P. Chaudhary', 'Planned'],
+    ['Audit dependency licences and add third-party notices', 'B. Pradhananga', 'Planned'],
+    ['Complete a data protection impact assessment and privacy notice for health data', 'B. Pradhananga', 'Planned'],
+    ['Audit accessibility: VoiceOver and TalkBack labels, contrast and text scaling', 'P. Chaudhary', 'Planned'],
   ];
-  const OWNERS = ['All', 'T. Buradkar', 'T. Buradkar', 'P. Chaudhary', 'All', 'B. Pradhananga', 'Each member', 'P. Chaudhary', 'D. S. Cherukuri', 'D. S. Cherukuri', 'D. S. Cherukuri', 'T. Buradkar', 'T. Buradkar', 'P. Chaudhary', 'B. Pradhananga', 'B. Pradhananga', 'P. Chaudhary', 'B. Pradhananga', 'B. Pradhananga', 'All'];
-  B.push({ t: 'table', key: 'todo', caption: 'To do list', cols: [0.5, 6.9, 1.4, 1.2], status: [3],
+  B.push({ t: 'table', key: 'todo', caption: 'To do list: completed actions and work planned for the next release', cols: [0.5, 6.9, 1.4, 1.2], status: [3],
     head: ['#', 'Action', 'Owner', 'Status'],
-    rows: todo.map((t, i) => [String(i + 1), t, OWNERS[i], 'To do']) });
+    rows: todo.map(([t, o, st], i) => [String(i + 1), t, o, st]) });
 
   h2('10.6. Appendix F: Source Code');
-  p('The source code is not printed in this report. Repository: [[GitHub or OneDrive URL]], release tag `v1.0.0`. Baseline analysed: https://github.com/flutter/samples/tree/36b4e6e6027d14c89e009212286c393877e90f3f/ai_recipe_generation. Table {T:evidence} lists the evidence files in the `report` folder.');
+  p('The source code is not printed in this report. Repository: https://github.com/Tanmay7390/recipe-genie, release tag `v1.0.0`. Baseline analysed: https://github.com/flutter/samples/tree/36b4e6e6027d14c89e009212286c393877e90f3f/ai_recipe_generation. Table {T:evidence} lists the evidence files in the `report` folder.');
   B.push({ t: 'table', key: 'evidence', caption: 'Evidence files', cols: [4.6, 5.4],
     head: ['File', 'Contents'],
     rows: [
@@ -175,6 +166,8 @@ module.exports = function back(ctx) {
       ['`evidence/places_model_eval_run.txt`', 'Maps grounding by model and thinking level'],
       ['`evidence/security_rules_test_2026-12-22.txt`', 'Security rules and data-rights test (AT1.1–AT1.5, NF3)'],
       ['`evidence/backend_smoke_test_2026-12-22.txt`', 'End-to-end test of sign-in, rules, mood, recipe, history and Maps'],
+      ['`figures/app_*.png`', 'App screens captured by `integration_test/screenshots_test.dart` with `tool/shots.sh` (Figures {F:ui} and {F:ui2})'],
+      ['`figures/fig_git.png`', 'Branch graph, pull requests and CI runs read from the repository (Figure {F:git})'],
       ['`evidence/unit_test_coverage_lcov.info`', 'Line coverage of the unit tests'],
       ['`evidence/metrics_recipe_genie.json`, `metrics_baseline.json`', 'Per-function size, complexity and maintainability'],
       ['`_source/`', 'Scripts and data that draw the figures, compute the estimates and build this document'],

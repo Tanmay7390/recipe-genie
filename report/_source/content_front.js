@@ -21,19 +21,19 @@ function cover(ctx) {
     c('**CN7021 – Advanced Software Engineering**', { size: 26, after: 600 }),
     c('**Recipe Genie**', { size: 52, color: L.C.accent, after: 120 }),
     c('Re-engineering an open-source Flutter AI recipe generator into a safe, grounded cooking companion',
-      { size: 28, color: '404040', after: 600 }),
+      { size: 28, color: L.C.ink, after: 600 }),
     c('**Group:** 1.G.B     **Seminar group:** [[number]]', { size: 24, after: 200 }),
     c('**Students Name & ID:**', { size: 24 }),
     c('Tanmay Krishnarao BURADKAR – u2998455 (Group Leader)', { size: 23 }),
     c('Prabin CHAUDHARY – u2985321', { size: 23 }),
     c('Deepak Sai CHERUKURI – u2892044', { size: 23 }),
     c('Bikal PRADHANANGA – u2799640', { size: 23, after: 200 }),
-    c('**Tutor:** [[tutor’s name]]', { size: 24 }),
+    c('**Tutor:** Emmanuel Favour Iyahen', { size: 24 }),
     c('**Module Leader:** Dr Hisham AbouGrad', { size: 24 }),
     c('December 2026', { size: 24, after: 600 }),
     c(`Word count: ${ctx.wordCount.toLocaleString('en-GB')} (sections 1–8, excluding tables, figures, captions, references and appendices)`,
       { size: 19, color: L.C.muted }),
-    c('Source code: [[repository URL]]', { size: 19, color: L.C.muted }),
+    c('Source code: https://github.com/Tanmay7390/recipe-genie', { size: 19, color: L.C.muted }),
   ];
 }
 
@@ -183,11 +183,10 @@ module.exports = function front(ctx) {
       ['`VoiceService`', 'Integration', 'Speech recognition for moods and commands; text-to-speech for steps', '2 unit tests'],
       ['Tests and CI workflow', 'Process', '21 unit and 10 integration tests; analyzer and unit tests on every push', 'Section 7; Figure {F:ci}'],
     ] });
-  p("Version control follows GitHub Flow (GitHub, 2026): `main` is always releasable, each story is built on a short-lived branch such as `feature/us5-allergy-guard`, and work merges through a reviewed pull request whose commits cite requirement IDs (Figure {F:git}).");
-  B.push({ t: 'ph', key: 'git', height: 2.3, caption: 'Version control evidence [[insert screenshots from the group repository]]',
-    items: ['Network graph: feature branches and merges into `main`', 'Insights › Contributors: commits per member', 'Closed pull requests with reviews'] });
+  p("Version control follows GitHub Flow (GitHub, 2026): `main` is always releasable, and work lands on short-lived branches (`test/integration-suites`, `ci/github-actions`, `docs/report`, `test/screenshots`) that merge through pull requests once CI passes (Figure {F:git}).");
+  B.push({ t: 'fig', key: 'git', file: 'fig_git', caption: 'Version control evidence: branch graph of `main`, merged pull requests and CI runs in the project repository' });
   p("Continuous integration runs on every push and pull request to `main` (Fowler, 2024): GitHub Actions installs Flutter 3.47.9, runs the analyzer and the 21 unit tests with coverage, and keeps the coverage report (Figure {F:ci}). The formatting check is advisory, because almost every file still differs from `dart format` output. Integration tests need a live project and an App Check debug token, so they run on a developer machine before release, keeping secrets out of the pipeline.");
-  B.push({ t: 'fig', key: 'ci', file: 'fig_ci', caption: 'CI pipeline in `.github/workflows/ci.yml` [[add a screenshot of a passing run]]' });
+  B.push({ t: 'fig', key: 'ci', file: 'fig_ci', caption: 'CI pipeline in `.github/workflows/ci.yml`; its runs and results are in Figure {F:git}' });
 
   h2('2.6. User Documentation');
   p("Onboarding explains consent and states that allergy checks are a guide, not a guarantee. The README covers set-up (Firebase project, App Check debug token, Remote Config) and tests, and `report/evidence` holds the logs behind every number here.");
@@ -198,9 +197,13 @@ module.exports = function front(ctx) {
   // ── 3 ─────────────────────────────────────────────────────────────────
   h1('3. External Interface Requirements');
   h2('3.1. User Interfaces');
-  p("The interface uses Cupertino (iOS-style) widgets. It is not claimed as an enhancement, but it carries safety rules: allergy warnings appear above the ingredients in red with an icon and text; starting cooking with an unresolved warning opens a confirmation naming each ingredient and allergen, with a stronger alert for severe allergies (BR1); cooking mode uses large type and keeps the screen awake (Figure {F:ui}).");
-  B.push({ t: 'ph', key: 'ui', height: 3.4, caption: 'Main screens of Recipe Genie [[insert simulator screenshots]]',
-    items: ['Home: paste a link, take a photo or describe a mood', 'Recipe card with an allergy warning and a swap', 'Cooking mode: step, timer and voice', 'Nearby: shops with hours and directions'] });
+  p("The interface uses Cupertino (iOS-style) widgets. It is not claimed as an enhancement, but it carries safety rules: allergy warnings appear above the ingredients in red with an icon and text; starting cooking with an unresolved warning opens a confirmation naming each ingredient and allergen, with a stronger alert for severe allergies (BR1); cooking mode uses large type and keeps the screen awake (Figures {F:ui} and {F:ui2}).");
+  B.push({ t: 'shots', key: 'ui', caption: 'Main screens of Recipe Genie on an iPhone simulator, from a test account with a severe dairy allergy',
+    shots: [['app_01_home', 'Home: paste a link, take a photo or describe a mood'], ['app_03_mood_ideas', 'Three ideas for a mood, within 20 minutes'],
+      ['app_05_recipe_warning', 'Recipe card with an allergy warning and a swap'], ['app_06_cooking', 'Cooking mode: one step at a time, with a timer']] });
+  B.push({ t: 'shots', key: 'ui2', caption: 'Further screens: video recipe, allergy profile, Nearby shops and a recipe card',
+    shots: [['app_07_video_recipe', 'Recipe from a YouTube Short, credited to its creator'], ['app_02_allergies', 'Allergy profile with severity levels'],
+      ['app_08_nearby', 'Nearby: shops with hours and directions'], ['app_04_recipe_top', 'Recipe card: time, calories, cost and macros']] });
   h2('3.2. Hardware Interfaces');
   p("The app uses the camera for photos (F3.1), the microphone for voice moods and commands (F3.2, F5.3), the speaker to read steps aloud and location, requested only while Nearby is open (BR5). No other hardware is needed.");
   h2('3.3. Software Interfaces');
