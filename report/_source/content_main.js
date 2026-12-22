@@ -243,7 +243,7 @@ module.exports = function main(ctx) {
     rows: [
       ['DF1', 'Optional schema fields let Gemini omit the recipe, so a valid Short gave “No recipe in this video” or “Genie got muddled”', 'Manual test with a real Short', 'Required fields; simpler schema', '`genie_debug_test.dart`'],
       ['DF2', 'Free-from items flagged, e.g. “dairy-free cheese” as dairy', 'Unit test design', 'Free-from labels per allergen', 'Free-from unit test'],
-      ['DF3', 'Withdrawing consent left meal logs behind', 'Code review', '`setConsent(false)` calls `deleteHealthData()`', 'AT1.5'],
+      ['DF3', 'Withdrawing consent left meal logs behind', 'Code review (AI-assisted)', '`setConsent(false)` calls `deleteHealthData()`', 'AT1.5'],
       ['DF4', 'A failed prefetch raised an unhandled async error', 'Debug log', 'Error dropped quietly; the tap retries', '`perf_eval_test.dart`'],
       ['DF5', 'Nearby never finished: a `whenComplete` callback returned the future it was waiting for', 'Integration test timeout', 'Callback no longer returns a value', '`perf_eval_test.dart`'],
       ['DF6', 'Low thinking stopped Maps grounding, doubling calls (49 s)', 'Timing tests', 'Medium thinking via Remote Config', '`places_model_eval_test.dart`'],
